@@ -91,6 +91,9 @@ Phần này là **chuyện đã làm thật**, không phải quy định. Mỗi 
 - **[Cùng công ty]** Chưa tổ chức huấn luyện ATVSLĐ, nên dòng số người được huấn luyện trong báo cáo phải ghi 0. Mục huấn luyện được đưa vào việc cần làm của năm sau thay vì ghi số cho đẹp.
 - **[Cùng công ty]** Bộ "mẫu 7 báo cáo" lan truyền trên mạng là file Excel do bên thứ ba soạn. Chính file đó ghi đây là bảng nhập liệu tóm lược, không phải mẫu pháp định. Công ty chỉ dùng để chuẩn bị số liệu, còn bản nộp thì lấy mẫu theo phụ lục của văn bản gốc.
 
+- **[Một phường ở Hà Nội, 12/2026]** Trạm y tế phường báo trong nhóm Zalo doanh nghiệp rằng trạm **không thu báo cáo khám sức khoẻ**. Báo cáo y tế lao động năm làm theo Phụ lục 8 TT 19/2016, và trạm mở **form online vào cuối tháng 12** để doanh nghiệp nhập. Kênh nộp có thể là form của trạm y tế chứ không phải cổng của Sở, nên hãy theo dõi nhóm Zalo của phường hoặc hỏi trạm.
+- **[Cùng thời điểm]** Đơn vị làm dịch vụ kế toán xác nhận họ chỉ kê khai báo cáo sử dụng lao động. Các báo cáo ATVSLĐ, TNLĐ, y tế lao động, BHTN doanh nghiệp phải tự nộp. Hỏi sớm thì kịp chuẩn bị.
+
 Có kinh nghiệm khác, mở issue theo mẫu *Chia sẻ kinh nghiệm tuân thủ*. Hướng dẫn ở mục **Đóng góp kinh nghiệm** trong [checklist tuân thủ](<../assets/checklist-tuan-thu-doanh-nghiep.md>).
 
 ## 8. Khi nào dừng và chuyển chuyên gia
