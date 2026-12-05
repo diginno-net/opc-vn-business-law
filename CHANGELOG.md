@@ -1,10 +1,12 @@
 # Changelog
 
-## Chưa phát hành — 2026-12-05
+## 1.5.0 — 2026-12-05 (GitHub Release v1.5.0)
 
-- Thêm `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`: thủ tục đăng ký doanh nghiệp (thành lập 5 loại hình và đơn vị phụ thuộc, thay đổi, tạm ngừng, giải thể, chấm dứt, chuyển đổi, cập nhật, cấp lại, hiệu đính, dừng thủ tục) và hộ kinh doanh cấp xã (9 thủ tục, gồm chuyển hộ lên doanh nghiệp). Mỗi dòng có hồ sơ chính, điều kiện và bẫy hay gặp; thêm bảng tra tình huống → thủ tục và bảng việc phải làm sau khi có kết quả.
-- Ghi nhận TT 121/2026/TT-BTC (21/08/2026) thay Mẫu số 1–5, 10, 12, 27, 30 và bỏ Mẫu số 11 Phụ lục I TT 68/2025; mẫu hộ kinh doanh Phụ lục II không bị thay. Nguồn là bài tổng hợp, nhãn VALIDITY_UNCONFIRMED; số mẫu chưa khoá thì ghi "mẫu tương ứng".
-- Nội dung viết mới, chỉ tham khảo cách chia nhóm thủ tục của một trang cẩm nang cộng đồng không có giấy phép mở; độ trùng cụm 8 từ với nguồn khoảng 6%, chủ yếu là tên mẫu, thuật ngữ luật và thời hạn luật định.
+- Thêm `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`: 29 thủ tục đăng ký doanh nghiệp (thành lập 5 loại hình, chi nhánh/VPĐD/địa điểm, thay đổi, tạm ngừng, giải thể, chấm dứt, chuyển đổi, cập nhật, cấp lại, hiệu đính, dừng thủ tục) và hộ kinh doanh cấp xã (9 thủ tục, gồm chuyển hộ lên doanh nghiệp). Mỗi dòng có số mẫu, hồ sơ chính, thời hạn, bẫy hay gặp và căn cứ; thêm quy tắc cho agent, bảng tra tình huống, bảng việc phải làm sau khi có kết quả.
+- **Đối chiếu bản gốc** NĐ 168/2025, NĐ 296/2026 (hiệu lực 23/07/2026) và văn bản hợp nhất 28/2026/VBHN-BTC (TT 68/2025 + TT 121/2026, TT 121 hiệu lực 21/08/2026) từ PDF Công báo; ghi SHA256 trong 08. Những điểm đáng chú ý: tạm ngừng DN tổng liên tiếp tối đa 24 tháng và phải xác nhận kinh doanh trở lại trong 05 ngày làm việc; chủ sở hữu hưởng lợi ngưỡng 25%; dừng thủ tục, hiệu đính giảm còn 02 ngày làm việc; đổi trụ sở mà đổi cơ quan thuế thì làm thủ tục thuế trước; giải thể gồm hai bước (07 ngày làm việc gửi quyết định, 05 ngày làm việc sau khi trả hết nợ nộp hồ sơ), CP chưa niêm yết kèm sổ đăng ký cổ đông; hộ kinh doanh được nhiều địa điểm, uỷ quyền thành viên hộ phải công chứng/chứng thực, tạm ngừng từ 15 ngày mới phải đăng ký, chấm dứt chỉ cần thông báo Mẫu 4; hộ phải ngừng hoạt động từ khi doanh nghiệp chuyển đổi được cấp giấy.
+- Thêm `assets/danh-ba-so-noi-vu-34-tinh.md`: địa chỉ, email chung của Sở Nội vụ 34 tỉnh, thành; công văn, hạn, kênh nộp báo cáo tiền lương, thưởng Tết 2027 (đợt 11/2026). Dữ liệu dạng dữ kiện lấy từ một trang cẩm nang cộng đồng, chưa kiểm từng dòng.
+- `audit_public.sh`: cho phép email chung đuôi `.gov.vn` chỉ trong file danh bạ Sở Nội vụ; các email, số điện thoại khác vẫn bị chặn.
+- Cập nhật 00 (mục đăng ký DN/HKD), 08 (nguồn, hash), SKILL (từ khoá kích hoạt, bản đồ tài liệu), README; thêm kịch bản đánh giá 25 (tạm ngừng vượt 24 tháng, Mẫu 27 mới, xác nhận trở lại).
 
 ## 1.4.0 — 2026-12-05 (GitHub Release v1.4.0)
 

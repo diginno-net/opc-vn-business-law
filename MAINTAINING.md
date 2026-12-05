@@ -2,6 +2,12 @@
 
 Tài liệu dành cho người duy trì skill. Trước khi phát hành, chạy qua checklist bên dưới.
 
+## Kiểm chứng 1.5.0 — chạy local 05/12/2026, phát hành GitHub Release v1.5.0
+
+- Thêm `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`, `assets/danh-ba-so-noi-vu-34-tinh.md`, kịch bản đánh giá 25; cập nhật 00, 08, SKILL, README; audit cho phép email `.gov.vn` chỉ trong file danh bạ.
+- Đã tải PDF Công báo NĐ 168/2025 (2 phần), NĐ 296/2026, VBHN 28/2026 (TT 68 + TT 121), kiểm SHA256, trích chữ bằng `pdftotext` và đọc các điều ghi trong 08. Luật Doanh nghiệp chưa đọc lại (nhãn [LDN]); PDF TT 121 riêng chưa đọc, dùng văn bản hợp nhất.
+- Kết quả test, eval, đóng gói, audit: xem mục kiểm chứng trong release note v1.5.0.
+
 ## Kiểm chứng 1.4.0 — chạy local 05/12/2026, phát hành GitHub Release v1.4.0
 
 - Thêm `references/11-year-end-labor-reports.md` (7 báo cáo lao động cuối năm, câu hỏi tự xác định diện phải nộp, kỳ 6 tháng, checklist, kinh nghiệm ẩn danh) và kịch bản đánh giá 24.

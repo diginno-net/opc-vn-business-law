@@ -59,6 +59,16 @@ Chi tiết tại [11 — Báo cáo lao động cuối năm](<11-year-end-labor-r
 | Luật Việc làm và nghị định hướng dẫn | Thông báo biến động lao động; báo cáo tham gia BHTN | VALIDITY_UNCONFIRMED. Biến động chỉ khi tăng/giảm từ 50 người; BHTN trước 15/01. Chưa kiểm số hiệu nghị định hướng dẫn hiện hành. |
 | NĐ 283/2026/NĐ-CP | Các điều về xử phạt báo cáo lao động, ATVSLĐ | VALIDITY_UNCONFIRMED. Mức phạt chỉ dẫn qua bài tổng hợp; không trích cho khách khi chưa kiểm bản gốc. |
 
+## Đăng ký doanh nghiệp, hộ kinh doanh — đợt 05/12/2026
+
+Chi tiết tại `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`; hash và trang tại [08 — Nguồn](<08-sources.md>).
+
+| Văn bản | Điều khoản | Kết luận và giới hạn |
+|---|---|---|
+| [NĐ168/2025/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2025-nd-cp-45354.htm) | Các điều liệt kê tại 08 | VERIFIED_SOURCE_TEXT. Hiệu lực 01/07/2025; đã bị NĐ296 sửa từ 23/07/2026. Đọc hai văn bản cùng nhau. |
+| [NĐ296/2026/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-296-2026-nd-cp-470177.htm) | Toàn văn | VERIFIED_SOURCE_TEXT. Hiệu lực 23/07/2026. Chưa tìm sửa đổi sau đó (VALIDITY_UNCONFIRMED từ 05/12/2026). |
+| TT68/2025/TT-BTC, sửa bởi TT121/2026/TT-BTC | Danh mục mẫu PL I, PL II; TT121 Điều 1–3 | VERIFIED_SOURCE_TEXT qua văn bản hợp nhất 28/2026/VBHN-BTC trên Công báo. Mẫu DN 1–5, 10, 12, 27, 30 bản mới từ 21/08/2026; Mẫu 11 bãi bỏ; PL II không đổi. |
+
 ## Danh mục lịch sử 17/10/2026 — chưa được rà soát toàn diện lại
 
 Bảng dưới là **đầu mối tra cứu**, không phải xác nhận hiệu lực tại 28/10. Nhất là đăng ký doanh nghiệp, GTGT, BHXH và toàn bộ sửa đổi luật doanh nghiệp: kiểm nguồn hiện hành trước khi dùng.

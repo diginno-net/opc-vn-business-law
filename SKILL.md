@@ -11,13 +11,15 @@ description: >-
   "hóa đơn máy tính tiền", "hóa đơn sai", "Điều 20 khoản 8", "luật phát triển doanh nghiệp
   nhỏ và vừa", "báo cáo tình hình sử dụng lao động", "Mẫu 01/PLI", "congvieclam",
   "hces.vn", "7 báo cáo lao động cuối năm", "báo cáo ATVSLĐ", "báo cáo y tế lao động",
-  "báo cáo bảo hiểm thất nghiệp", "checklist tuân thủ", "rà tuân thủ doanh nghiệp mới", hoặc cần checklist
+  "báo cáo bảo hiểm thất nghiệp", "checklist tuân thủ", "rà tuân thủ doanh nghiệp mới", "thủ tục đăng ký doanh nghiệp",
+  "thành lập công ty cần hồ sơ gì", "tạm ngừng kinh doanh", "giải thể", "đăng ký hộ kinh doanh",
+  "mẫu số 12", "Nghị định 168", "Nghị định 296", "Thông tư 121/2026", "Sở Nội vụ", "thưởng Tết", hoặc cần checklist
   pháp lý/thuế/lao động cho chủ doanh nghiệp nhỏ.
   Không tư vấn tranh chấp, tố tụng, M&A, đầu tư nước ngoài, phá sản — chuyển luật sư.
 license: CC-BY-4.0
 metadata:
   author: Diginno
-  version: 1.4.0
+  version: 1.5.0
   category: business-ops/functions
   jurisdiction: VN
   as_of: 2026-10-30
@@ -69,7 +71,8 @@ Cuối mỗi câu trả lời tư vấn, **luôn** chèn đúng dòng disclaimer
 | Báo cáo tình hình sử dụng lao động 6 tháng (Mẫu 01/PLI): hạn, kênh nộp, kê khai, ký số, lưu hồ sơ | [10 — Báo cáo sử dụng lao động](<references/10-labor-usage-report.md>) + [checklist](<assets/checklist-bao-cao-su-dung-lao-dong.md>) |
 | Bộ báo cáo lao động cuối năm (7 loại: sử dụng LĐ, biến động LĐ, ATVSLĐ, TNLĐ, y tế LĐ, cho thuê lại LĐ, BHTN): tự xác định diện phải nộp, hạn, kỳ 6 tháng hay quên | [11 — Báo cáo lao động cuối năm](<references/11-year-end-labor-reports.md>) |
 | Checklist tuân thủ 85 nghĩa vụ cho DN nhỏ mới thành lập (câu hỏi tự kiểm, hồ sơ nên lưu, lịch năm, bài học khi rà) | [checklist tuân thủ](<assets/checklist-tuan-thu-doanh-nghiep.md>) |
-| Thủ tục đăng ký DN/HKD theo tình huống (thành lập, thay đổi, tạm ngừng, giải thể, cấp lại, hiệu đính, chuyển HKD lên DN): hồ sơ, mẫu, nơi nộp, việc làm sau khi có kết quả | [checklist thủ tục đăng ký](<assets/checklist-thu-tuc-dang-ky-kinh-doanh.md>) |
+| Thủ tục đăng ký DN/HKD theo tình huống (thành lập, thay đổi, tạm ngừng, giải thể, cấp lại, hiệu đính, chuyển HKD lên DN): số mẫu theo TT 68 + TT 121, thời hạn theo NĐ 168 + NĐ 296, căn cứ từng dòng | [checklist thủ tục đăng ký](<assets/checklist-thu-tuc-dang-ky-kinh-doanh.md>) |
+| Địa chỉ, email chung Sở Nội vụ 34 tỉnh; công văn và hạn báo cáo tiền lương, thưởng Tết 2027 theo tỉnh | [danh bạ Sở Nội vụ](<assets/danh-ba-so-noi-vu-34-tinh.md>) |
 | Mẫu điều lệ, checklist, câu hỏi tư vấn | `assets/` |
 | Đánh giá cổng có điều kiện / mô phỏng TNDN trước ưu đãi | [so_sanh_thue.py](<scripts/so_sanh_thue.py>) — đọc hợp đồng tại [05](<references/05-tax.md>) trước gọi |
 

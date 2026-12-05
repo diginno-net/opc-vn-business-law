@@ -99,15 +99,17 @@ Khi có văn bản mới:
 5. Kiểm tra link trong file này (không có link chết).
 6. Nếu thay đổi lớn: cập nhật `evals/evals.json` và chạy lại thử nghiệm.
 
-## Đầu mối thủ tục đăng ký doanh nghiệp, hộ kinh doanh — 05/12/2026
+## Thủ tục đăng ký doanh nghiệp, hộ kinh doanh — đối chiếu bản gốc 05/12/2026
 
-Dùng cho `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`. Chưa đọc bản gốc trong đợt này; nhãn VALIDITY_UNCONFIRMED.
+Dùng cho `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`. Đã tải PDF Công báo, trích văn bản bằng `pdftotext` và đọc các điều liệt kê.
 
-| Văn bản | Nguồn đã xem | Giới hạn |
+| Văn bản | Nguồn trực tiếp | Điều khoản / giới hạn |
 |---|---|---|
-| NĐ168/2025/NĐ-CP | Bài tổng hợp biểu mẫu hộ kinh doanh theo NĐ168 trên trang tra cứu pháp luật | Có dự thảo sửa đổi năm 2026 ([xaydungchinhsach.chinhphu.vn](https://xaydungchinhsach.chinhphu.vn/sua-doi-bo-sung-nghi-dinh-so-168-2025-nd-cp-ve-dang-ky-doanh-nghiep-de-xuat-nhieu-diem-moi-119260624094938108.htm)); dự thảo chưa phải luật |
-| TT68/2025/TT-BTC | Trang tổng hợp: Phụ lục I mẫu doanh nghiệp, Phụ lục II mẫu hộ kinh doanh; Mẫu 01, 02, 03, 05 Phụ lục II | Mẫu 04 Phụ lục II (chấm dứt) chưa đối chiếu riêng |
-| TT121/2026/TT-BTC | Bài tổng hợp ngày 21–25/08/2026: thay Mẫu 1–5, 10, 12, 27, 30 và bỏ Mẫu 11 Phụ lục I; không sửa Phụ lục II. Có văn bản hợp nhất 28/2026/VBHN-BTC trên Công báo | Chưa đọc PDF gốc, chưa khoá ngày hiệu lực |
+| NĐ168/2025/NĐ-CP | [Công báo](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2025-nd-cp-45354.htm); [PDF số 885+886](https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45354/57297-1-2025885-886168-2025-nd-cp.pdf) (95 trang, SHA256 `1386802dd406b4b353513eea3d42748906f18d7cb0e97a293c10d03e8d30b7a8`); [PDF số 887+888](https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45354/57300-1-2025887-888168-2025-nd-cp.pdf) (42 trang, SHA256 `ce5ad272a921574ed1e53f4d4a194a00f1d9b84a95a97b930949ac9e202a4d1d`) | Điều 24, 26, 27, 30–32, 40, 43, 46, 47, 49, 60, 62, 64, 66, 77, 82, 83, 87, 95, 99, 100, 103, 104, 110, 115. Phải đọc cùng NĐ296. |
+| NĐ296/2026/NĐ-CP | [Công báo](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-296-2026-nd-cp-470177.htm); [PDF 14 trang](https://congbaocdn.chinhphu.vn/180507251028987904/2026/8/6/470177-1785986982_v1_1786011235_signed.pdf) (SHA256 `dbb637b1f4ca8a3a6df160b273f1e7afe253c64b831b422cb4bc6eaef6de0336`) | Toàn văn. Hiệu lực 23/07/2026. Chủ sở hữu hưởng lợi ngưỡng 25%; tạm ngừng tổng liên tiếp ≤24 tháng và xác nhận trở lại trong 05 ngày làm việc; 03 → 02 ngày làm việc cho dừng thủ tục, hiệu đính, chấm dứt chi nhánh (Điều 66 khoản 4); giải thể CP chưa niêm yết kèm sổ đăng ký cổ đông; khai thác cơ sở dữ liệu thay bản sao giấy tờ. |
+| TT68/2025/TT-BTC + TT121/2026/TT-BTC | [Văn bản hợp nhất 28/2026/VBHN-BTC, Công báo số 507-VBHN ngày 10/09/2026](https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/10/470421-1789036937_v1_1789037737_signed.pdf) (273 trang, SHA256 `f7b707a4748e6ba281743c255f138c03d340b6a444b0cb1d1c37ac7b5fa062fa`) | Danh mục mẫu PL I, PL II; TT121 thay Mẫu 1–5, 10, 12, 27, 30, bãi bỏ Mẫu 11 PL I, hiệu lực 21/08/2026, chuyển tiếp hồ sơ đã tiếp nhận (TT121 Điều 2). Văn bản hợp nhất không thay văn bản gốc; chưa đọc PDF TT121 riêng. |
+| Luật Doanh nghiệp 2020 (sửa đổi 2022, 2025) | Chưa đọc lại | Dữ kiện gắn [LDN] trong checklist. |
+| Danh bạ Sở Nội vụ, đợt báo cáo thưởng Tết 2027 | Tổng hợp của một trang cẩm nang cộng đồng (11/2026) | Chưa kiểm từng địa chỉ, email, link; link biểu mẫu chỉ có giá trị trong đợt. |
 
 ## Lịch rà soát đề xuất
 

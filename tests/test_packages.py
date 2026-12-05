@@ -45,7 +45,7 @@ class PackageTests(unittest.TestCase):
                 self.assertIn('opc-vn-business-law/references/11-year-end-labor-reports.md', names)
                 self.assertFalse(any('/evals/' in name or '/tests/' in name for name in names))
                 self.assertNotIn('opc-vn-business-law/scripts/run_evals.py', names)
-            with zipfile.ZipFile(Path(directory) / 'opc-vn-business-law-v1.4.0.zip') as archive:
+            with zipfile.ZipFile(Path(directory) / 'opc-vn-business-law-v1.5.0.zip') as archive:
                 names += archive.namelist()
                 self.assertIn('evals/calculator_cases.json', archive.namelist())
                 self.assertIn('tests/test_so_sanh_thue.py', archive.namelist())

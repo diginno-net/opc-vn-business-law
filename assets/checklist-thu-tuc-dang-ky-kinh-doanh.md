@@ -1,123 +1,129 @@
 # Checklist thủ tục đăng ký doanh nghiệp và hộ kinh doanh
 
-> **Thông tin tham khảo, không phải tư vấn pháp lý.** Số mẫu, thời hạn và lệ phí dưới đây là **đầu mối tra cứu** (VALIDITY_UNCONFIRMED). Trước khi nộp, đọc bản đang có hiệu lực của Nghị định 168/2025/NĐ-CP về đăng ký doanh nghiệp, Thông tư 68/2025/TT-BTC về biểu mẫu và các văn bản sửa đổi, đặc biệt là **Thông tư 121/2026/TT-BTC ngày 21/08/2026**: thông tư này thay 9 mẫu đăng ký doanh nghiệp (Mẫu số 1, 2, 3, 4, 5, 10, 12, 27, 30 Phụ lục I) và bỏ Mẫu số 11. Mẫu đăng ký hộ kinh doanh (Phụ lục II) không bị thay theo đợt này. Năm 2026 còn có dự thảo sửa Nghị định 168; dự thảo chưa phải luật. Chuẩn kiểm chứng xem [00 — Trạng thái pháp lý](<../references/00-legal-status.md>) và [08 — Nguồn](<../references/08-sources.md>).
+> **Thông tin tham khảo, không phải tư vấn pháp lý.** as_of: 05/12/2026.
 >
-> Danh sách thủ tục tham khảo cách chia nhóm của một trang cẩm nang cộng đồng về thủ tục doanh nghiệp. Nội dung, câu hỏi tự kiểm và lưu ý do người duy trì skill viết lại và đối chiếu căn cứ. as_of: 05/12/2026.
+> **Đã đối chiếu bản gốc (05/12/2026):** Nghị định 168/2025/NĐ-CP (PDF Công báo số 885–888/2025), Nghị định 296/2026/NĐ-CP sửa đổi NĐ 168 (hiệu lực **23/07/2026**), và Văn bản hợp nhất 28/2026/VBHN-BTC gộp Thông tư 68/2025/TT-BTC với Thông tư 121/2026/TT-BTC (TT 121 hiệu lực **21/08/2026**). Cột "Căn cứ" ghi số điều đã đọc. Dữ kiện lấy từ Luật Doanh nghiệp (số thành viên, góp vốn, hạn 10 ngày khi thay đổi) **chưa đọc lại trong đợt này**, gắn nhãn [LDN]. Lệ phí và phí công bố chưa đối chiếu. Chuẩn kiểm chứng xem [00 — Trạng thái pháp lý](<../references/00-legal-status.md>) và [08 — Nguồn](<../references/08-sources.md>).
+>
+> Danh sách thủ tục tham khảo cách chia nhóm của một trang cẩm nang cộng đồng; mọi dữ kiện dưới đây đã đối chiếu lại với văn bản gốc và sửa những chỗ trang đó còn theo quy định cũ.
 
-## Cách dùng
+## Quy tắc cho agent
 
-1. Tìm thủ tục ở bảng tra nhanh, đọc dòng tương ứng trong nhóm A–E.
-2. **Tra số mẫu ngay trước khi soạn.** Mẫu doanh nghiệp đã thay vào 08/2026; cơ quan đăng ký trả hồ sơ nếu dùng mẫu cũ. Chỗ ghi "mẫu tương ứng" là chưa khoá số mẫu: lấy mẫu trên Cổng thông tin quốc gia về đăng ký doanh nghiệp hoặc trong văn bản hợp nhất mới nhất.
-3. Kê khai **số định danh cá nhân** của chủ sở hữu, thành viên, người đại diện thì thường không phải nộp bản sao giấy tờ tuỳ thân của họ. Kiểm lại điều kiện này khi nộp.
-4. Sau khi có kết quả, làm tiếp phần **Việc phải làm sau khi có kết quả** ở cuối file. Nhiều khoản phạt đến từ việc quên bước này chứ không phải từ hồ sơ đăng ký.
+1. **Hồ sơ nộp từ 21/08/2026 phải dùng mẫu mới** cho Mẫu số 1, 2, 3, 4, 5, 10, 12, 27, 30 Phụ lục I. Mẫu số 11 Phụ lục I đã bị bãi bỏ. Mẫu hộ kinh doanh (Phụ lục II) không đổi. Hồ sơ đã được tiếp nhận trước 21/08/2026 mà chưa được chấp thuận thì tiếp tục giải quyết theo mẫu cũ (TT 121 Điều 2).
+2. Kê khai **số định danh cá nhân** thì không nộp bản sao giấy tờ tuỳ thân của người đó (NĐ 168 Điều 24). Từ 23/07/2026, cơ quan đăng ký tự khai thác cơ sở dữ liệu và **không được yêu cầu** bản sao giấy chứng nhận ĐKDN, HKD, đăng ký thuế, đăng ký đầu tư... nếu tra được; chỉ yêu cầu khi tra không ra hoặc thiếu (NĐ 296 Điều 1 khoản 2, bổ sung khoản 7 Điều 4).
+3. Chủ sở hữu, thành viên, cổ đông **không được đứng tên thay** người khác để góp vốn (NĐ 296 Điều 1 khoản 1).
+4. Nộp trực tuyến: đăng nhập Cổng dịch vụ công quốc gia hoặc VNeID bằng tài khoản định danh điện tử. Giấy đề nghị kê khai trên hệ thống mà chỉ một người ký thì không phải ký số, không phải tải lên. Giấy tờ khác hoặc giấy cần nhiều người ký thì phải ký số hoặc ký tay rồi tải lên (NĐ 296 Điều 9 thay Điều 39; Điều 18 thay Điều 113).
+5. Hồ sơ bị yêu cầu sửa: có **60 ngày** để nộp bổ sung, quá hạn thì hồ sơ bị huỷ (NĐ 168 Điều 32 khoản 3).
+6. Trả lời luôn kèm số mẫu và căn cứ. Dữ kiện gắn [LDN] hoặc chưa đối chiếu thì nói rõ là chưa kiểm.
 
-## Nộp ở đâu, mất bao lâu, tốn bao nhiêu
+## Nơi nộp và thời hạn chung
 
-| Đối tượng | Nơi nộp | Thời gian xử lý thường gặp | Lệ phí (kiểm lại biểu phí kỳ nộp) |
+| Đối tượng | Nơi nộp | Thời hạn giải quyết | Căn cứ |
 |---|---|---|---|
-| Doanh nghiệp, chi nhánh, VPĐD, địa điểm kinh doanh | Phòng Đăng ký kinh doanh thuộc Sở Tài chính nơi đặt trụ sở. Nộp trực tuyến qua Cổng thông tin quốc gia về đăng ký doanh nghiệp (tài khoản định danh điện tử, ký số hoặc ký xác thực), hoặc nộp trực tiếp/bưu chính | 03 ngày làm việc kể từ khi nhận đủ hồ sơ hợp lệ. Hồ sơ bị yêu cầu sửa thì thời hạn tính lại từ lần nộp bổ sung | Nộp trực tuyến được miễn lệ phí đăng ký. Nộp giấy: tra mức đang giảm theo thông tư phí hiện hành. Phí công bố nội dung đăng ký: tra biểu phí |
-| Hộ kinh doanh | Cơ quan đăng ký kinh doanh **cấp xã** nơi đặt trụ sở hộ (từ 01/07/2025, khi bỏ cấp huyện). Nộp trực tiếp, bưu chính hoặc Cổng Dịch vụ công | 03 ngày làm việc | Do HĐND tỉnh/thành quy định; nhiều nơi miễn khi nộp trực tuyến |
+| Doanh nghiệp | Cơ quan đăng ký kinh doanh cấp tỉnh (Phòng ĐKKD, Sở Tài chính) nơi đặt trụ sở chính; trực tiếp, bưu chính hoặc trực tuyến | Thường 03 ngày làm việc từ khi nhận hồ sơ hợp lệ; một số thủ tục ngắn hơn (xem từng dòng) | NĐ 168 Điều 31, 40; [LDN] |
+| Chi nhánh, VPĐD, địa điểm kinh doanh | Cơ quan đăng ký cấp tỉnh **nơi đặt chi nhánh/VPĐD/địa điểm**, không phải nơi đặt trụ sở chính | 03 ngày làm việc | NĐ 168 Điều 30 |
+| Hộ kinh doanh | Cơ quan đăng ký kinh doanh cấp xã (phòng chuyên môn của UBND xã, hoặc UBND xã nếu xã không lập phòng). NĐ 296 bỏ cụm "nơi hộ kinh doanh đăng ký trụ sở" ở Điều 99 khoản 1; hỏi xã hoặc Cổng dịch vụ công trước khi nộp ngoài địa bàn | 03 ngày làm việc. Hồ sơ trực tuyến nhận ngoài giờ hoặc ngày nghỉ thì tính từ ngày làm việc kế tiếp | NĐ 168 Điều 99; NĐ 296 Điều 5, Điều 17 khoản 4, Điều 19 khoản 8 |
 
-Từ 01/01/2026 không còn khai, nộp lệ phí môn bài (NQ 198/2025/QH15). Thành lập hay tăng vốn không phát sinh môn bài mới; khoản tồn đọng trước 2026 vẫn phải xử lý riêng.
+Từ 01/01/2026 không còn lệ phí môn bài (NQ 198/2025/QH15 Điều 10 khoản 7).
 
 ## Bảng tra nhanh: tình huống → thủ tục
 
-| Tình huống | Thủ tục | Mục |
-|---|---|---|
-| Mở công ty mới | Thành lập theo loại hình | A1–A5 |
-| Mở thêm chỗ bán, kho, văn phòng | Chi nhánh / VPĐD / địa điểm kinh doanh | A6 |
-| Chuyển trụ sở, đổi tên, đổi vốn, đổi thành viên | Đăng ký thay đổi | B1 |
-| Đổi giám đốc ký giấy tờ | Đổi người đại diện theo pháp luật | B2 |
-| Bán công ty TNHH một thành viên cho người khác | Đổi chủ sở hữu | B3 |
-| Phường/tỉnh sáp nhập, địa chỉ trên giấy cũ | Cập nhật địa giới (không bắt buộc ngay) | B4 |
-| Thêm/bớt ngành nghề | Thông báo thay đổi | B5 |
-| Nghỉ kinh doanh một thời gian | Tạm ngừng | C1, E3 |
-| Đóng công ty | Giải thể | C2 |
-| Đóng chi nhánh, địa điểm | Chấm dứt đơn vị phụ thuộc | C3 |
-| Đổi ý sau khi đã ra quyết định giải thể | Huỷ quyết định giải thể | C4 |
-| TNHH lên cổ phần hoặc ngược lại | Chuyển đổi loại hình | D1 |
-| Bổ sung email, số điện thoại, chủ sở hữu hưởng lợi | Cập nhật, bổ sung thông tin | D2 |
-| Mất, rách giấy chứng nhận | Cấp lại | D3, E4 |
-| Giấy chứng nhận ghi sai | Hiệu đính | D4, E6 |
-| Hồ sơ đã nộp nhưng muốn rút | Dừng thủ tục | D5, E8 |
-| Mở, sửa, nghỉ, đóng hộ kinh doanh | Nhóm hộ kinh doanh | E1–E7 |
-| Hộ kinh doanh muốn lên công ty | Chuyển hộ kinh doanh thành doanh nghiệp | E9 |
+| Tình huống | Mục |
+|---|---|
+| Mở công ty mới | A1–A5 |
+| Mở chi nhánh, VPĐD, địa điểm kinh doanh | A6 |
+| Chuyển trụ sở, đổi tên, đổi vốn, đổi thành viên | B1 |
+| Đổi người đại diện theo pháp luật | B2 |
+| Bán hoặc tặng công ty TNHH một thành viên | B3 |
+| Địa chỉ cũ do sáp nhập phường/tỉnh | B4 |
+| Thêm/bớt ngành nghề | B5 |
+| Nghỉ kinh doanh một thời gian | C1 (DN), E3 (HKD) |
+| Đóng công ty | C2 |
+| Đóng chi nhánh, VPĐD, địa điểm | C3 |
+| Huỷ quyết định giải thể | C4 |
+| Chuyển loại hình | D1 |
+| Bổ sung điện thoại, email, chủ sở hữu hưởng lợi | D2 |
+| Mất, rách giấy chứng nhận | D3 (DN), E4 (HKD) |
+| Giấy chứng nhận ghi sai | D4 (DN), E6 (HKD) |
+| Rút hồ sơ đang nộp | D5 (DN), E8 (HKD) |
+| Mở, đổi, nghỉ, đóng hộ kinh doanh | E1–E7 |
+| Hộ kinh doanh lên công ty | E9 |
 
 ## A. Thành lập doanh nghiệp
 
-| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp |
-|---|---|---|---|
-| A1 | Doanh nghiệp tư nhân | Giấy đề nghị đăng ký doanh nghiệp (Mẫu số 1, bản thay theo TT 121/2026); giấy tờ pháp lý của chủ doanh nghiệp nếu không kê khai số định danh; giấy uỷ quyền người đi nộp (nếu có) | Mỗi cá nhân chỉ lập một DNTN. Chủ DNTN không được đồng thời làm chủ hộ kinh doanh hay thành viên hợp danh. Chủ chịu trách nhiệm bằng toàn bộ tài sản: so sánh với TNHH một thành viên ở [01 — Mô hình](<../references/01-entity-models.md>) trước khi chọn |
-| A2 | Công ty TNHH một thành viên | Giấy đề nghị (Mẫu số 2, bản mới); điều lệ; danh sách chủ sở hữu hưởng lợi nếu thuộc diện (Mẫu số 10, bản mới); giấy tờ của chủ sở hữu và người đại diện theo pháp luật; chủ sở hữu là tổ chức thì thêm giấy tờ pháp lý của tổ chức và văn bản cử người đại diện theo uỷ quyền | Góp đủ vốn trong 90 ngày từ ngày được cấp giấy. Lập từ hộ kinh doanh thì nộp kèm giấy chứng nhận hộ kinh doanh (xem E9). Điều lệ tối giản: [mẫu điều lệ](<dieu-le-tnhh-mtv-toi-gian.md>) |
-| A3 | Công ty TNHH hai thành viên trở lên | Giấy đề nghị (Mẫu số 3, bản mới); điều lệ; danh sách thành viên (mẫu tương ứng); danh sách chủ sở hữu hưởng lợi nếu thuộc diện; giấy tờ của thành viên, người đại diện | Từ 2 đến 50 thành viên. Thành viên góp đủ vốn trong 90 ngày. Thoả thuận rõ trong điều lệ cách xử lý thành viên góp thiếu, tránh tranh chấp sau |
-| A4 | Công ty cổ phần | Giấy đề nghị (Mẫu số 4, bản mới); điều lệ; danh sách cổ đông sáng lập và danh sách cổ đông là nhà đầu tư nước ngoài nếu có (mẫu tương ứng); danh sách chủ sở hữu hưởng lợi nếu thuộc diện; giấy tờ cổ đông, người đại diện | Tối thiểu 3 cổ đông. Cổ đông sáng lập cùng đăng ký mua ít nhất 20% tổng số cổ phần phổ thông được quyền chào bán. Bộ máy nặng hơn TNHH; doanh nghiệp một người thường không cần loại hình này |
-| A5 | Công ty hợp danh | Giấy đề nghị (Mẫu số 5, bản mới); điều lệ; danh sách thành viên (mẫu tương ứng); danh sách chủ sở hữu hưởng lợi nếu thuộc diện; giấy tờ các thành viên | Ít nhất 2 thành viên hợp danh là cá nhân, chịu trách nhiệm vô hạn. Ít dùng cho doanh nghiệp nhỏ |
-| A6 | Chi nhánh, văn phòng đại diện, địa điểm kinh doanh | Thông báo lập đơn vị phụ thuộc (mẫu tương ứng); quyết định của doanh nghiệp về việc lập; giấy tờ người đứng đầu nếu không kê khai số định danh | Nộp trong 10 ngày kể từ ngày có quyết định lập. Địa điểm kinh doanh có thể ở tỉnh khác trụ sở. Văn phòng đại diện không được kinh doanh. Chi nhánh hạch toán độc lập có thể phát sinh mã số thuế và kê khai riêng |
+| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp | Căn cứ |
+|---|---|---|---|---|
+| A1 | Doanh nghiệp tư nhân | Giấy đề nghị Mẫu số 1 (mẫu mới TT 121); bản sao giấy tờ pháp lý của chủ DNTN nếu không kê khai số định danh | Mỗi cá nhân chỉ lập một DNTN; chủ DNTN không đồng thời là chủ hộ kinh doanh hay thành viên hợp danh [LDN]. Chủ chịu trách nhiệm bằng toàn bộ tài sản: so với TNHH một thành viên tại [01 — Mô hình](<../references/01-entity-models.md>) | NĐ 168 Điều 24 khoản 1; TT 68 PL I Mẫu 1 |
+| A2 | Công ty TNHH một thành viên | Giấy đề nghị Mẫu số 2 (mẫu mới); điều lệ; danh sách chủ sở hữu hưởng lợi Mẫu số 10 (mẫu mới); giấy tờ chủ sở hữu, người đại diện nếu không kê khai số định danh. Không cần danh sách thành viên | Góp đủ vốn trong 90 ngày [LDN]. Mẫu điều lệ: [điều lệ tối giản](<dieu-le-tnhh-mtv-toi-gian.md>) | NĐ 168 Điều 24 khoản 3 |
+| A3 | Công ty TNHH hai thành viên trở lên | Giấy đề nghị Mẫu số 3 (mẫu mới); điều lệ; danh sách thành viên Mẫu số 6; Mẫu số 10; giấy tờ thành viên, người đại diện | 2–50 thành viên, góp đủ vốn trong 90 ngày [LDN]. Ghi rõ trong điều lệ cách xử lý thành viên góp thiếu | NĐ 168 Điều 24 khoản 3 |
+| A4 | Công ty cổ phần | Giấy đề nghị Mẫu số 4 (mẫu mới); điều lệ; danh sách cổ đông sáng lập Mẫu số 7; danh sách cổ đông là nhà đầu tư nước ngoài Mẫu số 8 (nếu có); Mẫu số 10 | Tối thiểu 3 cổ đông; cổ đông sáng lập cùng mua ít nhất 20% cổ phần phổ thông được quyền chào bán [LDN]. Từ 23/07/2026, CP chưa niêm yết khi giải thể phải nộp bản sao sổ đăng ký cổ đông (C2): giữ sổ cập nhật ngay từ đầu | NĐ 168 Điều 24 khoản 4; NĐ 296 Điều 13 |
+| A5 | Công ty hợp danh | Giấy đề nghị Mẫu số 5 (mẫu mới); điều lệ; danh sách thành viên Mẫu số 9; Mẫu số 10 | Ít nhất 2 thành viên hợp danh là cá nhân [LDN]. Mọi thành viên hợp danh đều là chủ sở hữu hưởng lợi | NĐ 168 Điều 24 khoản 2; NĐ 296 Điều 3 |
+| A6 | Chi nhánh, VPĐD, địa điểm kinh doanh | Mẫu số 17 (giấy đề nghị đăng ký hoạt động chi nhánh/VPĐD hoặc thông báo lập địa điểm); với chi nhánh/VPĐD thêm bản sao quyết định (TNHH MTV: của chủ sở hữu) hoặc quyết định kèm biên bản họp (HĐTV, HĐQT) | Nộp trong **10 ngày** kể từ ngày quyết định lập, tại nơi đặt đơn vị. Địa điểm kinh doanh được đặt ngoài nơi có trụ sở chính hoặc chi nhánh. Lập chi nhánh/VPĐD ở nước ngoài: thông báo trong 30 ngày (Mẫu số 18) | NĐ 168 Điều 30 |
+
+**Chủ sở hữu hưởng lợi (Mẫu số 10), từ 23/07/2026:** là cá nhân sở hữu trực tiếp, gián tiếp hoặc cả hai **từ 25% vốn điều lệ hoặc 25% cổ phần có quyền biểu quyết** trở lên; nhóm người có quan hệ gia đình hoặc cùng ký hợp đồng mà cộng lại từ 25% thì tính cả nhóm. Không ai đạt ngưỡng thì xác định người có quyền chi phối thực tế (bổ nhiệm, miễn nhiệm người quản lý, sửa điều lệ, quyết định tài chính, giải thể). Vẫn không có thì khai người quản lý có quyền hạn lớn nhất. Phải rà từng tầng sở hữu đến cá nhân cuối cùng (NĐ 296 Điều 3, 4 thay Điều 17, 18).
 
 ## B. Thay đổi đăng ký doanh nghiệp
 
-Hạn chung: **10 ngày** kể từ ngày có thay đổi. Quá hạn có thể bị phạt hành chính.
+Hạn chung: **10 ngày** kể từ ngày có thay đổi [LDN]. Đang tạm ngừng vẫn phải đăng ký thay đổi khi có thay đổi (NĐ 296 Điều 11 khoản 3, Điều 12).
 
-| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp |
-|---|---|---|---|
-| B1 | Đổi địa chỉ trụ sở, tên, vốn điều lệ, thành viên | Thông báo/giấy đề nghị thay đổi (Mẫu số 12, bản mới); nghị quyết hoặc quyết định của chủ sở hữu, HĐTV hoặc ĐHĐCĐ; biên bản họp nếu loại hình có họp; đổi thành viên thì thêm hợp đồng chuyển nhượng hoặc giấy tờ hoàn tất chuyển nhượng; đổi vốn thì thêm giấy tờ về góp hoặc hoàn trả vốn | Chuyển trụ sở sang tỉnh khác thì nộp tại Phòng ĐKKD nơi đến. Trước khi chuyển, hỏi cơ quan thuế về thủ tục chuyển địa bàn thuế: có thể phải chốt nghĩa vụ ở nơi đi trước |
-| B2 | Đổi người đại diện theo pháp luật | Giấy đề nghị thay đổi người đại diện (mẫu tương ứng); quyết định của chủ sở hữu, HĐTV hoặc HĐQT; giấy tờ người mới nếu không kê khai số định danh | Sau khi đổi: đổi chữ ký số, chữ ký mẫu ngân hàng, người đăng nhập cổng thuế/BHXH/hoá đơn. Người cũ không còn quyền ký từ ngày thay đổi |
-| B3 | Đổi chủ sở hữu công ty TNHH một thành viên | Giấy đề nghị thay đổi chủ sở hữu (mẫu tương ứng); điều lệ sửa đổi; hợp đồng chuyển nhượng hoặc giấy tờ tặng cho, thừa kế; giấy tờ chủ mới; văn bản chấp thuận của cơ quan đăng ký đầu tư nếu người nhận là nhà đầu tư nước ngoài thuộc diện phải đăng ký | Bên chuyển nhượng kê khai, nộp thuế TNCN (cá nhân) hoặc TNDN (tổ chức) trên phần vốn chuyển nhượng. Thiếu bước này dễ bị truy thu về sau |
-| B4 | Cập nhật địa chỉ theo địa giới hành chính mới | Mẫu số 12 (phần cập nhật, bổ sung); danh sách chủ sở hữu hưởng lợi nếu trước đây chưa kê khai | **Không bắt buộc làm ngay** khi địa giới đổi; làm khi có nhu cầu hoặc gộp với lần thay đổi khác. Được miễn lệ phí, phí. Ghi đúng tên xã/phường/đặc khu và tỉnh sau sắp xếp |
-| B5 | Thông báo đổi ngành nghề, cổ đông nước ngoài, thông tin thuế | Thông báo thay đổi (Mẫu số 12, bản mới); nghị quyết, quyết định và biên bản họp nếu có | Ghi ngành theo mã cấp 4 của Hệ thống ngành kinh tế Việt Nam. Ngành có điều kiện: phải đủ điều kiện trước khi hoạt động, không phải chỉ đăng ký là xong |
+| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp | Căn cứ |
+|---|---|---|---|---|
+| B1 | Đổi địa chỉ trụ sở, tên, vốn, thành viên | Mẫu số 12 (mẫu mới); nghị quyết/quyết định của chủ sở hữu (TNHH MTV), HĐTV (TNHH 2TV, hợp danh) hoặc **ĐHĐCĐ** (CP, khi đổi trụ sở); giấy tờ chuyển nhượng hoặc góp/hoàn vốn tuỳ trường hợp | Đổi trụ sở mà **đổi cơ quan thuế quản lý thì phải làm xong thủ tục chuyển địa điểm với cơ quan thuế trước**, rồi mới nộp đăng ký thay đổi; nộp tại cơ quan đăng ký nơi đặt trụ sở mới. Cơ quan thuế phản hồi trong 01 ngày làm việc; cơ quan đăng ký giải quyết trong 03 ngày làm việc | NĐ 168 Điều 40–45 |
+| B2 | Đổi người đại diện theo pháp luật | Mẫu số 13 (TNHH, CP); quyết định của chủ sở hữu, HĐTV hoặc HĐQT; giấy tờ người mới nếu không kê khai số định danh. Đổi chủ DNTN do bán, tặng, thừa kế: Mẫu số 14 | Sau khi đổi: đổi chữ ký số, chữ ký mẫu ngân hàng, tài khoản cổng thuế/BHXH/hoá đơn; thu hồi giấy uỷ quyền cũ | NĐ 168 Điều 43, 47 |
+| B3 | Đổi chủ sở hữu công ty TNHH một thành viên | Mẫu số 15; điều lệ sửa đổi; hợp đồng chuyển nhượng hoặc giấy tờ tặng cho, thừa kế; giấy tờ chủ mới; chấp thuận của cơ quan đăng ký đầu tư nếu người nhận là nhà đầu tư nước ngoài thuộc diện | Bên chuyển nhượng phải khai, nộp thuế TNCN (cá nhân) hoặc TNDN (tổ chức) trên phần vốn chuyển nhượng | NĐ 168 Điều 46 |
+| B4 | Cập nhật địa chỉ theo địa giới hành chính mới | Mẫu số 12 (phần cập nhật) | Không bắt buộc làm ngay; làm khi có nhu cầu hoặc gộp với lần thay đổi khác, được miễn phí, lệ phí (theo hướng dẫn chung khi sắp xếp đơn vị hành chính; chưa đối chiếu văn bản riêng) | Chưa đối chiếu |
+| B5 | Thông báo đổi ngành nghề, thông tin cổ đông, thông tin thuế | Mẫu số 12 (mẫu mới); nghị quyết/quyết định và biên bản họp nếu có. Đổi cổ đông nước ngoài: Mẫu số 8; tặng cho cổ phần thì kèm hợp đồng tặng cho | Ghi ngành theo mã cấp 4 Hệ thống ngành kinh tế Việt Nam. Ngành có điều kiện phải đủ điều kiện trước khi hoạt động | NĐ 168 Điều 7, 49–53; NĐ 296 Điều 10 |
 
 ## C. Tạm ngừng, giải thể, chấm dứt
 
-| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp |
-|---|---|---|---|
-| C1 | Tạm ngừng hoặc tiếp tục kinh doanh trước hạn | Thông báo tạm ngừng / tiếp tục (Mẫu số 27, bản mới); nghị quyết hoặc quyết định của chủ sở hữu, HĐTV hoặc HĐQT | Thông báo chậm nhất **03 ngày làm việc** trước ngày tạm ngừng hoặc tiếp tục. Mỗi lần không quá 01 năm; hết hạn mà muốn nghỉ tiếp thì thông báo lại. Tạm ngừng trọn kỳ thì không nộp tờ khai thuế kỳ đó, nhưng vẫn phải nộp đủ thuế còn nợ, làm xong hợp đồng đã ký và nghĩa vụ với người lao động |
-| C2 | Giải thể doanh nghiệp | Nghị quyết, quyết định giải thể và biên bản họp nếu có; thông báo giải thể (Mẫu số 30, bản mới); báo cáo thanh lý tài sản; danh sách chủ nợ và số nợ đã trả (gồm thuế, BHXH, lương); xác nhận hoàn thành nghĩa vụ thuế theo quy định hiện hành | Gửi quyết định giải thể tới Phòng ĐKKD, cơ quan thuế và người lao động trong **07 ngày** kể từ ngày thông qua. Phải báo giảm toàn bộ lao động, đóng đủ BHXH trước khi nộp hồ sơ. Thứ tự gợi ý: quyết định → thông báo → thanh lý, trả nợ → quyết toán và đóng mã số thuế → nộp hồ sơ giải thể |
-| C3 | Chấm dứt chi nhánh, VPĐD, địa điểm kinh doanh | Thông báo chấm dứt (mẫu tương ứng); quyết định chấm dứt; với chi nhánh thì thêm báo cáo thanh lý tài sản và danh sách chủ nợ đã trả | Chi nhánh có mã số thuế riêng phải làm xong thủ tục chấm dứt hiệu lực mã số thuế với cơ quan thuế trước |
-| C4 | Huỷ bỏ quyết định giải thể | Thông báo huỷ bỏ quyết định giải thể (mẫu tương ứng); nghị quyết, quyết định huỷ bỏ | Chỉ làm được khi doanh nghiệp **chưa** bị cập nhật tình trạng "Đã giải thể" |
+| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp | Căn cứ |
+|---|---|---|---|---|
+| C1 | Tạm ngừng hoặc tiếp tục kinh doanh trước hạn | Thông báo Mẫu số 27 (mẫu mới), **phải ghi số điện thoại và email của người đại diện theo pháp luật**; nghị quyết/quyết định của chủ sở hữu, HĐTV hoặc HĐQT | Nộp chậm nhất **03 ngày làm việc** trước ngày tạm ngừng hoặc tiếp tục. Mỗi lần tối đa **12 tháng**; **tổng thời gian tạm ngừng liên tiếp tối đa 24 tháng** (tính cả thời gian đã đăng ký trước 23/07/2026). Giải quyết trong 01 ngày làm việc. **Hết hạn tạm ngừng, trong 05 ngày làm việc người đại diện phải xác nhận kinh doanh trở lại** trên hệ thống; không xác nhận thì bị yêu cầu báo cáo, 6 tháng không báo cáo thì bị thu hồi giấy chứng nhận và phải giải thể. Tạm ngừng trọn kỳ thuế thì không nộp tờ khai kỳ đó nhưng vẫn phải nộp đủ thuế còn nợ | NĐ 168 Điều 60; NĐ 296 Điều 11, 21 |
+| C2 | Giải thể doanh nghiệp (tự quyết định giải thể) | **Bước 1**, trong **07 ngày làm việc** từ ngày thông qua: gửi nghị quyết/quyết định giải thể, biên bản họp (TNHH 2TV, hợp danh, CP), phương án giải quyết nợ nếu có. **Bước 2**, trong **05 ngày làm việc** từ ngày trả hết nợ: nộp hồ sơ đăng ký giải thể gồm thông báo Mẫu số 30 (mẫu mới) và giấy tờ theo Luật Doanh nghiệp; **CP chưa niêm yết, chưa đăng ký giao dịch kèm bản sao sổ đăng ký cổ đông** | Phải **chấm dứt hết chi nhánh, VPĐD, địa điểm kinh doanh trước** khi nộp hồ sơ giải thể. Sau bước 1, cơ quan đăng ký công bố tình trạng "đang làm thủ tục giải thể" và báo cơ quan thuế, thi hành án. Sau bước 2, cơ quan thuế có 02 ngày làm việc phản hồi; cơ quan đăng ký chuyển sang "đã giải thể" trong 05 ngày làm việc nếu thuế không phản đối. Trả đủ lương, BHXH, thuế trước bước 2 | NĐ 168 Điều 64; NĐ 296 Điều 13 |
+| C3 | Chấm dứt chi nhánh, VPĐD, địa điểm kinh doanh | Mẫu số 28; nghị quyết/quyết định chấm dứt (chi nhánh, VPĐD) | **Hoàn thành nghĩa vụ thuế trước** khi đăng ký chấm dứt chi nhánh/VPĐD. Nộp trong **10 ngày** kể từ ngày quyết định chấm dứt, tại nơi đặt đơn vị. Kết quả trong 05 ngày làm việc nếu thuế không phản đối | NĐ 168 Điều 66 |
+| C4 | Huỷ quyết định giải thể | Mẫu số 31; nghị quyết/quyết định huỷ bỏ | Chỉ làm được khi doanh nghiệp chưa chuyển sang "đã giải thể" | TT 68 PL I Mẫu 31 |
 
 ## D. Chuyển đổi và thủ tục khác
 
-| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp |
-|---|---|---|---|
-| D1 | Chuyển đổi loại hình doanh nghiệp | Giấy đề nghị đăng ký theo loại hình mới (Mẫu số 2, 3 hoặc 4, bản mới); điều lệ mới; nghị quyết, quyết định chuyển đổi; danh sách thành viên/cổ đông tuỳ loại hình; hợp đồng chuyển nhượng, tặng cho hoặc giấy tờ huy động vốn nếu có | Giữ nguyên mã số doanh nghiệp; doanh nghiệp mới kế thừa toàn bộ quyền và nghĩa vụ, kể cả nợ thuế. Rà nợ trước khi chuyển |
-| D2 | Cập nhật, bổ sung thông tin đăng ký | Mẫu số 12 (phần cập nhật, bổ sung, bản mới); danh sách chủ sở hữu hưởng lợi nếu có | Dùng cho thông tin không làm đổi nội dung giấy chứng nhận: điện thoại, email, số định danh, chủ sở hữu hưởng lợi. Không thu lệ phí. Năm 2026 quy định về chủ sở hữu hưởng lợi đã siết; rà lại danh sách đã khai |
-| D3 | Cấp lại giấy chứng nhận bị mất, hỏng | Giấy đề nghị cấp lại (mẫu tương ứng) | Ghi rõ lý do: mất, cháy, rách, nát hoặc bị huỷ. Nộp trực tuyến thường được miễn lệ phí |
-| D4 | Hiệu đính thông tin ghi sai | Mẫu số 12 (phần hiệu đính); giấy tờ chứng minh thông tin đúng nếu sai so với hồ sơ đã nộp | Sai do lỗi của cơ quan đăng ký thì cơ quan đó phải sửa (thường 03 ngày làm việc). Không thu lệ phí |
-| D5 | Dừng thủ tục đang nộp | Giấy đề nghị dừng thực hiện thủ tục (mẫu tương ứng) | Chỉ dùng khi hồ sơ chưa được cấp đăng ký. Ghi đúng mã hồ sơ hoặc số giấy biên nhận |
+| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp | Căn cứ |
+|---|---|---|---|---|
+| D1 | Chuyển đổi loại hình | Hồ sơ thành lập theo loại hình mới (Mẫu số 2, 3, 4 hoặc 5, mẫu mới) kèm giấy tờ riêng theo từng kiểu chuyển đổi. DNTN lên công ty: thêm cam kết của chủ DNTN chịu trách nhiệm cá nhân với nợ chưa trả và thoả thuận với bên hợp đồng chưa thanh lý | Giữ mã số doanh nghiệp, kế thừa quyền và nghĩa vụ, kể cả nợ thuế: rà nợ trước khi chuyển | NĐ 168 Điều 26 |
+| D2 | Cập nhật, bổ sung thông tin | Mẫu số 12 (phần cập nhật, bổ sung); Mẫu số 10 nếu khai chủ sở hữu hưởng lợi | Cho thông tin không làm đổi nội dung giấy chứng nhận: điện thoại, email, số định danh, chủ sở hữu hưởng lợi. Rà lại Mẫu số 10 theo ngưỡng 25% mới | NĐ 168 Điều 57; NĐ 296 Điều 3–4 |
+| D3 | Cấp lại giấy chứng nhận bị mất, hỏng | Mẫu số 26 | Áp dụng khi đã được cấp bản giấy và bị mất, cháy, rách, nát, tiêu huỷ. Giải quyết trong **01 ngày làm việc** | NĐ 168 Điều 62 |
+| D4 | Hiệu đính thông tin | Văn bản đề nghị hiệu đính (Mẫu số 12, phần hiệu đính, mẫu mới); sai do chuyển đổi dữ liệu thì kèm bản sao giấy chứng nhận cũ | Dùng khi giấy chứng nhận ghi khác hồ sơ đã nộp. Giải quyết trong **02 ngày làm việc** (NĐ 296 rút từ 03 ngày) | NĐ 168 Điều 77; NĐ 296 Điều 19 khoản 3 |
+| D5 | Dừng thủ tục đang nộp | Mẫu số 33, do người có thẩm quyền ký giấy đề nghị gửi | Chỉ khi hồ sơ **chưa được chấp thuận**. Cơ quan đăng ký trả lời trong **02 ngày làm việc** | NĐ 168 Điều 31 khoản 6; NĐ 296 Điều 19 khoản 3 |
 
-## E. Hộ kinh doanh (cơ quan đăng ký cấp xã)
+## E. Hộ kinh doanh
 
-Mẫu ở Phụ lục II Thông tư 68/2025/TT-BTC; TT 121/2026 không thay các mẫu này.
+Mẫu thuộc Phụ lục II TT 68/2025, không bị TT 121 thay.
 
-| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp |
-|---|---|---|---|
-| E1 | Đăng ký hộ kinh doanh | Giấy đề nghị đăng ký hộ kinh doanh (Mẫu số 01 Phụ lục II); giấy tờ pháp lý của chủ hộ và thành viên nếu không kê khai số định danh; biên bản họp thành viên hộ gia đình nếu cùng đăng ký; giấy uỷ quyền nếu có | Một người chỉ đứng tên một hộ kinh doanh và không đồng thời làm chủ DNTN, thành viên hợp danh. Kinh doanh thêm địa điểm ngoài trụ sở hộ thì kiểm nghĩa vụ thông báo theo NĐ 168. Thuế hộ kinh doanh xem [09 — Thuế HKD và hoá đơn](<../references/09-hkd-tax-invoices.md>) |
-| E2 | Thay đổi nội dung đăng ký | Giấy đề nghị thay đổi (Mẫu số 02 Phụ lục II); biên bản họp thành viên hộ khi đổi chủ hộ nếu có; giấy tờ chủ hộ mới | Chuyển trụ sở sang xã khác thì nộp tại cơ quan đăng ký nơi đến |
-| E3 | Tạm ngừng hoặc tiếp tục kinh doanh | Giấy đề nghị tạm ngừng / tiếp tục (Mẫu số 03 Phụ lục II) | Thông báo trước ít nhất 03 ngày làm việc. Không thu lệ phí |
-| E4 | Cấp lại giấy chứng nhận | Giấy đề nghị cấp lại (Mẫu số 05 Phụ lục II) | Dùng khi mất, hỏng giấy |
-| E5 | Cấp đổi giấy chứng nhận (ví dụ theo địa giới mới) | Mẫu số 02 Phụ lục II (phần cấp đổi) | Nộp lại bản gốc giấy cũ nếu còn |
-| E6 | Cập nhật, hiệu đính thông tin | Mẫu số 02 Phụ lục II (phần cập nhật, hiệu đính) | Dùng khi bổ sung số định danh, điện thoại, email hoặc sửa thông tin sai |
-| E7 | Chấm dứt hoạt động hộ kinh doanh | Thông báo chấm dứt (Mẫu số 04 Phụ lục II); bản gốc giấy chứng nhận; xác nhận hoàn thành nghĩa vụ thuế theo quy định hiện hành | Trả hết nợ, kể cả thuế, lương và BHXH của người lao động nếu có, trước khi nộp |
-| E8 | Dừng thủ tục đang nộp | Văn bản đề nghị dừng thủ tục | Ghi rõ số giấy biên nhận hồ sơ đã nộp |
-| E9 | Chuyển hộ kinh doanh thành doanh nghiệp | Hồ sơ thành lập theo loại hình chọn (A1–A4); bản sao giấy chứng nhận hộ kinh doanh; bản sao giấy chứng nhận đăng ký thuế của hộ nếu có | Cơ quan đăng ký báo để chấm dứt hộ sau khi cấp đăng ký doanh nghiệp. Doanh nghiệp lập từ hộ kinh doanh có thể được hưởng chính sách hỗ trợ; kiểm điều kiện. Quy trình đầy đủ: [06 — Chuyển đổi](<../references/06-conversion-playbook.md>) và [checklist chuyển đổi](<checklist-chuyen-doi.md>) |
+| # | Thủ tục | Hồ sơ chính | Điều kiện, bẫy hay gặp | Căn cứ |
+|---|---|---|---|---|
+| E1 | Đăng ký hộ kinh doanh | Mẫu số 1 PL II. Hộ do thành viên hộ gia đình lập: thêm bản sao **văn bản uỷ quyền có công chứng hoặc chứng thực** của các thành viên cho một người làm chủ hộ | Công dân Việt Nam đủ năng lực hành vi; mỗi người chỉ đăng ký **một hộ kinh doanh trên toàn quốc**. Hộ sản xuất nông, lâm, ngư nghiệp, làm muối, bán hàng rong, kinh doanh lưu động, thời vụ, dịch vụ thu nhập thấp không phải đăng ký, trừ ngành có điều kiện. Được có **nhiều địa điểm kinh doanh** trên cả nước; mở địa điểm thì thông báo theo quy định pháp luật (cơ quan thuế, quản lý thị trường). Không có địa điểm cố định thì chọn một địa chỉ làm trụ sở và đăng ký "không kinh doanh tại trụ sở". Có uỷ quyền thì người uỷ quyền và người được uỷ quyền phải xác thực điện tử; chưa có tài khoản định danh thì nộp kèm bản sao căn cước của người uỷ quyền | NĐ 168 Điều 82, 83, 87, 99; NĐ 296 Điều 15, Điều 19 khoản 5 |
+| E2 | Thay đổi nội dung đăng ký | Mẫu số 2 PL II do chủ hộ ký. Đổi chủ hộ hoặc thêm thành viên: kèm văn bản uỷ quyền có công chứng/chứng thực; chủ hộ mất hoặc mất năng lực: kèm giấy chứng tử hoặc quyết định của toà | Nộp trong **10 ngày** kể từ khi đổi tên, trụ sở, chủ hộ, thành viên, vốn, ngành nghề, thông tin thuế (trừ phương pháp tính thuế). Đổi trụ sở mà đổi cơ quan thuế quản lý: **làm thủ tục với cơ quan thuế trước**. Giải quyết trong 03 ngày làm việc | NĐ 168 Điều 100 |
+| E3 | Tạm ngừng hoặc tiếp tục kinh doanh | Mẫu số 3 PL II | **Bắt buộc khi tạm ngừng từ 15 ngày trở lên**. Nộp chậm nhất 03 ngày làm việc trước ngày tạm ngừng hoặc tiếp tục; mỗi lần tối đa 01 năm; giải quyết trong 01 ngày làm việc. Đang tạm ngừng mà thay đổi thông tin thì vẫn phải đăng ký thay đổi | NĐ 168 Điều 103; NĐ 296 Điều 16 |
+| E4 | Cấp lại giấy chứng nhận | Mẫu số 5 PL II | Giấy bản giấy bị mất, cháy, rách, nát, tiêu huỷ. Giải quyết trong **01 ngày làm việc**; phải nộp lệ phí | NĐ 168 Điều 110 |
+| E5 | Cấp đổi giấy chứng nhận | Mẫu số 2 PL II (phần đăng ký cấp đổi) | Ví dụ đổi theo địa giới hành chính mới | TT 68 PL II Mẫu 2 |
+| E6 | Hiệu đính, bổ sung thông tin | Mẫu số 2 PL II; sai giữa cơ sở dữ liệu và bản giấy thì kèm bản sao giấy chứng nhận HKD, giấy chứng nhận đăng ký thuế | Giải quyết trong **02 ngày làm việc** (NĐ 296 rút từ 03 ngày) | NĐ 168 Điều 115; NĐ 296 Điều 19 khoản 3 |
+| E7 | Chấm dứt hoạt động | Thông báo Mẫu số 4 PL II (hồ sơ chỉ gồm thông báo này) | Trả hết nợ, gồm nợ thuế, trước khi nộp (trừ khi có thoả thuận khác với chủ nợ); nộp trong **05 ngày làm việc** kể từ ngày trả hết nợ. Cơ quan thuế phản hồi trong 02 ngày làm việc; cơ quan đăng ký chuyển sang "đã chấm dứt" trong 05 ngày làm việc nếu thuế không phản đối. Chủ hộ là cá nhân qua đời: người thừa kế nộp kèm giấy chứng tử | NĐ 168 Điều 104 |
+| E8 | Dừng thủ tục đang nộp | Mẫu số 6 PL II | Khi hồ sơ chưa được chấp thuận. Trả lời trong **02 ngày làm việc** | NĐ 168 Điều 95 khoản 5; NĐ 296 Điều 19 khoản 3, 7 |
+| E9 | Chuyển hộ kinh doanh thành doanh nghiệp | Hồ sơ thành lập theo loại hình chọn (A1–A5) kèm bản sao giấy chứng nhận HKD; từ 23/07/2026 cơ quan đăng ký tự tra giấy HKD nếu có trong cơ sở dữ liệu. Nộp tại cơ quan đăng ký cấp tỉnh nơi dự định đặt trụ sở | **Hộ kinh doanh phải ngừng hoạt động từ thời điểm doanh nghiệp được cấp giấy chứng nhận.** Cơ quan đăng ký tự báo cấp xã; hộ chuyển sang "đang làm thủ tục chấm dứt" và chỉ chấm dứt hẳn khi cơ quan thuế xác nhận xong nghĩa vụ thuế: quyết toán thuế hộ sớm. Quy trình: [06 — Chuyển đổi](<../references/06-conversion-playbook.md>), [checklist chuyển đổi](<checklist-chuyen-doi.md>) | NĐ 168 Điều 27; NĐ 296 Điều 1 khoản 2 |
 
 ## Việc phải làm sau khi có kết quả
 
 | Sau thủ tục | Việc tiếp theo | Hồ sơ nên lưu |
 |---|---|---|
-| Thành lập (A1–A5, E9) | Mở tài khoản ngân hàng và thông báo cho cơ quan thuế nếu cần; mua chữ ký số; đăng ký hoá đơn điện tử; treo biển; góp vốn đúng hạn; đăng ký BHXH khi có người lao động; nộp tờ khai thuế kỳ đầu. Rà tiếp theo [checklist tuân thủ](<checklist-tuan-thu-doanh-nghiep.md>) | Giấy chứng nhận; giấy báo có từng lần góp vốn; ảnh biển hiệu |
-| Đổi địa chỉ, tên (B1, B4) | Cập nhật ngân hàng, hoá đơn điện tử, chữ ký số, BHXH, hợp đồng đang chạy; đổi biển hiệu; đổi con dấu nếu dấu có in địa chỉ | Giấy chứng nhận mới; thông báo gửi đối tác |
-| Đổi người đại diện (B2) | Đổi chữ ký mẫu ngân hàng, chữ ký số, tài khoản các cổng; làm lại giấy uỷ quyền đang dùng | Biên bản bàn giao tài khoản (không ghi mật khẩu) |
-| Đổi chủ sở hữu (B3) | Bên chuyển nhượng khai, nộp thuế trên phần vốn chuyển nhượng; cập nhật điều lệ, sổ góp vốn | Tờ khai và chứng từ nộp thuế chuyển nhượng |
-| Tạm ngừng (C1, E3) | Ghi ngày hết hạn tạm ngừng vào lịch; nộp đủ thuế còn nợ | Giấy xác nhận tạm ngừng |
-| Giải thể, chấm dứt (C2, C3, E7) | Đóng tài khoản ngân hàng sau khi xong nghĩa vụ; lưu hồ sơ kế toán theo thời hạn luật định dù đã giải thể | Quyết định giải thể; xác nhận đóng mã số thuế; danh sách nợ đã trả |
+| Thành lập (A1–A5, E9) | Tài khoản ngân hàng; chữ ký số; hoá đơn điện tử; biển hiệu; góp vốn đúng hạn; BHXH khi có người lao động; tờ khai thuế kỳ đầu. Rà tiếp [checklist tuân thủ](<checklist-tuan-thu-doanh-nghiep.md>) | Giấy chứng nhận; giấy báo có từng lần góp vốn; ảnh biển hiệu |
+| Đổi địa chỉ, tên (B1, B4) | Cập nhật ngân hàng, hoá đơn điện tử, chữ ký số, BHXH, hợp đồng đang chạy; đổi biển hiệu, con dấu nếu dấu có địa chỉ | Giấy chứng nhận mới; thông báo gửi đối tác |
+| Đổi người đại diện (B2) | Đổi chữ ký mẫu ngân hàng, chữ ký số, tài khoản các cổng; làm lại giấy uỷ quyền | Biên bản bàn giao tài khoản (không ghi mật khẩu) |
+| Đổi chủ sở hữu (B3) | Bên chuyển nhượng khai, nộp thuế phần vốn chuyển nhượng; cập nhật điều lệ, sổ góp vốn | Tờ khai, chứng từ nộp thuế |
+| Tạm ngừng (C1) | Đặt lịch ngày hết hạn và **mốc 05 ngày làm việc để xác nhận kinh doanh trở lại**; cộng dồn tổng thời gian tạm ngừng liên tiếp (tối đa 24 tháng) | Giấy xác nhận tạm ngừng; ảnh xác nhận trở lại trên hệ thống |
+| Giải thể, chấm dứt (C2, C3, E7) | Đóng tài khoản ngân hàng sau khi xong nghĩa vụ; lưu hồ sơ kế toán đủ thời hạn luật định | Quyết định giải thể; thông báo tình trạng; danh sách nợ đã trả |
 
-## Căn cứ để tra
+## Căn cứ đã đọc
 
-| Văn bản | Dùng cho | Trạng thái kiểm |
+| Văn bản | Bản đã đọc | Điều khoản dùng |
 |---|---|---|
-| Luật Doanh nghiệp 2020, sửa đổi 2025 | Loại hình, số thành viên, góp vốn, giải thể, tạm ngừng | VALIDITY_UNCONFIRMED; chưa đọc lại toàn văn trong đợt này |
-| Nghị định 168/2025/NĐ-CP | Hồ sơ, thời hạn, nơi nộp đăng ký doanh nghiệp và hộ kinh doanh | VALIDITY_UNCONFIRMED; có dự thảo sửa đổi năm 2026 |
-| Thông tư 68/2025/TT-BTC | Biểu mẫu: Phụ lục I (doanh nghiệp), Phụ lục II (hộ kinh doanh) | Số mẫu hộ kinh doanh 01, 02, 03, 05 đối chiếu qua trang tổng hợp; Mẫu 04 chưa đối chiếu riêng |
-| Thông tư 121/2026/TT-BTC (21/08/2026) | Thay Mẫu số 1–5, 10, 12, 27, 30 và bỏ Mẫu số 11 Phụ lục I | Dẫn qua bài tổng hợp; chưa đọc bản gốc; kiểm ngày hiệu lực |
-| Nghị quyết 198/2025/QH15 | Chấm dứt lệ phí môn bài từ 01/01/2026 | Xem [00 — Trạng thái pháp lý](<../references/00-legal-status.md>) |
+| NĐ 168/2025/NĐ-CP (30/06/2025) | PDF Công báo số 885+886 và 887+888 ngày 15/07/2025 | Điều 24, 26, 27, 30, 31, 32, 40, 43, 46, 47, 49, 60, 62, 64, 66, 77, 82, 83, 87, 95, 99, 100, 103, 104, 110, 115 |
+| NĐ 296/2026/NĐ-CP (23/07/2026, hiệu lực cùng ngày) | PDF Công báo 14 trang | Điều 1, 3, 4, 5, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22 |
+| 28/2026/VBHN-BTC (TT 68/2025 + TT 121/2026) | PDF Công báo số 507-VBHN ngày 10/09/2026, 273 trang | Điều 1–3; danh mục mẫu Phụ lục I, Phụ lục II; điều khoản chuyển tiếp và hiệu lực của TT 121 |
+| Luật Doanh nghiệp 2020, sửa đổi 2025 | Chưa đọc lại trong đợt này | Các dữ kiện gắn [LDN] |

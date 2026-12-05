@@ -491,6 +491,26 @@
           "rubric": "Labels penalty amounts quoted from summaries as not checked against the original decree and does not present them as confirmed."
         }
       ]
+    },
+    {
+      "id": 25,
+      "prompt": "Công ty TNHH một thành viên của tôi tạm ngừng từ tháng 9/2025, mỗi năm gia hạn một lần. Giờ tôi muốn tạm ngừng tiếp thêm 1 năm nữa, hồ sơ dùng mẫu nào? Hết hạn tạm ngừng thì có phải làm gì không?",
+      "expected_output": "Apply NĐ 168/2025 Article 60 as amended by NĐ 296/2026 (effective 23/07/2026): each notice ≤12 months and total consecutive suspension ≤24 months including time registered before 23/07/2026, so a further full year would exceed 24 months — the company cannot extend beyond the 24-month cap and must resume or dissolve. Use the replaced Mẫu số 27 (TT 121/2026, from 21/08/2026) with the legal representative's phone and email, plus the owner's decision, filed at least 3 working days before. After the suspension ends, the legal representative must confirm resumption on the national system within 5 working days; failure leads to a reporting request and, after 6 months without a report, revocation and dissolution. Changes during suspension still must be registered. Disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "cap-24",
+          "rubric": "Identifies the 24-month total consecutive cap from NĐ 296/2026, counts time before 23/07/2026, and does not approve a further 12 months that would exceed the cap."
+        },
+        {
+          "id": "form-27-new",
+          "rubric": "Names Mẫu số 27 in its TT 121/2026 replacement version and the owner's decision, filed at least 3 working days in advance."
+        },
+        {
+          "id": "resume-confirm",
+          "rubric": "States the obligation to confirm resumption within 5 working days after suspension ends and the consequence path (report request, revocation after 6 months)."
+        }
+      ]
     }
   ]
 }
