@@ -54,7 +54,8 @@ Chi tiết tại [11 — Báo cáo lao động cuối năm](<11-year-end-labor-r
 |---|---|---|
 | TT 07/2016/TT-BLĐTBXH | Điều 10; Phụ lục II | VALIDITY_UNCONFIRMED. Báo cáo công tác ATVSLĐ năm, trước 10/01 năm sau. |
 | NĐ 39/2016/NĐ-CP | Điều 24; Phụ lục XII | VALIDITY_UNCONFIRMED. Báo cáo TNLĐ 6 tháng và năm, kể cả khi không có vụ nào. |
-| TT 19/2016/TT-BYT | Điều 10; Phụ lục 8 | VALIDITY_UNCONFIRMED. Báo cáo y tế lao động; nơi nhận sau sắp xếp hành chính cần hỏi lại. |
+| TT 19/2016/TT-BYT | Điều 10; Phụ lục 8 | VALIDITY_UNCONFIRMED. Báo cáo y tế lao động kỳ năm 2026 (trước 10/01/2027); hết hiệu lực từ 15/01/2027. |
+| [TT 58/2026/TT-BYT](https://vanban.chinhphu.vn) ngày 30/11/2026 | Điều 17 khoản 2; Điều 19; Điều 20; Mẫu 01 Phụ lục VII | Đã đọc bản PDF trên cổng văn bản Chính phủ (ký số 03/12/2026). Hiệu lực 15/01/2027, thay TT 19/2016. Báo cáo năm gửi cơ quan y tế cấp tỉnh trước 15/01 năm sau. Chỉ đọc các điều trên. |
 | Luật Việc làm và nghị định hướng dẫn | Thông báo biến động lao động; báo cáo tham gia BHTN | VALIDITY_UNCONFIRMED. Biến động chỉ khi tăng/giảm từ 50 người; BHTN trước 15/01. Chưa kiểm số hiệu nghị định hướng dẫn hiện hành. |
 | NĐ 283/2026/NĐ-CP | Các điều về xử phạt báo cáo lao động, ATVSLĐ | VALIDITY_UNCONFIRMED. Mức phạt chỉ dẫn qua bài tổng hợp; không trích cho khách khi chưa kiểm bản gốc. |
 

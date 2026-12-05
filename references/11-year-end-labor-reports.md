@@ -12,11 +12,23 @@ Cuối năm, nhiều trang và nhóm cộng đồng chia sẻ danh sách "7 báo
 | 2 | Thông báo biến động lao động | **Chỉ khi** số lao động tăng hoặc giảm từ 50 người trở lên | Khi phát sinh | Luật Việc làm và nghị định hướng dẫn | 4–8 triệu |
 | 3 | Công tác an toàn, vệ sinh lao động (ATVSLĐ) năm | Người sử dụng lao động, **kể cả văn phòng, kể cả khi không có tai nạn** | trước 10/01/2027 | TT 07/2016/TT-BLĐTBXH (Phụ lục II) | 2–6 triệu |
 | 4 | Tổng hợp tình hình tai nạn lao động (TNLĐ) năm | Người sử dụng lao động, **kể cả khi không có vụ nào** (ghi 0) | trước 10/01/2027 | NĐ 39/2016/NĐ-CP (Phụ lục XII) | 10–20 triệu |
-| 5 | Y tế lao động năm | Cơ sở lao động | trước 10/01/2027 | TT 19/2016/TT-BYT (Phụ lục 8) | Chưa thấy điều khoản phạt riêng |
+| 5 | Y tế lao động năm | Cơ sở lao động | trước 10/01/2027 | TT 19/2016/TT-BYT (Phụ lục 8). **Từ 15/01/2027 thay bằng TT 58/2026/TT-BYT**, xem mục 1a | Chưa thấy điều khoản phạt riêng |
 | 6 | Hoạt động cho thuê lại lao động | **Chỉ** doanh nghiệp có giấy phép cho thuê lại lao động | trước 20/12/2026 | NĐ 145/2020 | 1–3 triệu |
 | 7 | Tình hình tham gia bảo hiểm thất nghiệp (BHTN) năm | Người sử dụng lao động thuộc diện đóng BHTN | trước 15/01/2027 | Luật Việc làm và nghị định hướng dẫn | Chưa thấy chế tài riêng |
 
 Mức phạt dẫn theo bài tổng hợp, với căn cứ là NĐ 283/2026/NĐ-CP. Thông thường tổ chức bị phạt gấp đôi cá nhân. **Chưa đọc NĐ 283/2026 gốc**, nên không trích mức phạt cho khách khi chưa kiểm văn bản.
+
+## 1a. Báo cáo y tế lao động đổi văn bản từ 15/01/2027
+
+Đã đọc bản PDF **TT 58/2026/TT-BYT** ngày 30/11/2026 trên cổng văn bản Chính phủ. Thông tư này hướng dẫn quản lý vệ sinh lao động và sức khoẻ người lao động.
+
+- **Hiệu lực 15/01/2027** (Điều 20). TT 19/2016/TT-BYT hết hiệu lực cùng ngày.
+- Người sử dụng lao động gửi báo cáo theo **Mẫu 01 Phụ lục VII** đến cơ quan chuyên môn về y tế thuộc UBND cấp tỉnh, **trước 15/01 năm sau** (khoản 2 Điều 17). Điều này không nhắc kỳ 6 tháng.
+- Hồ sơ sức khoẻ đã lập theo TT 19/2016 được dùng tiếp, chỉ cần bổ sung thông tin phát sinh theo Phụ lục II (Điều 19).
+- **Kỳ năm 2026:** hạn trước 10/01/2027 rơi vào lúc TT 19/2016 còn hiệu lực, nên an toàn nhất là nộp theo Phụ lục 8 TT 19/2016 trước 10/01/2027. Nếu Sở Y tế ra hướng dẫn khác thì làm theo hướng dẫn đó.
+- **Từ kỳ năm 2027:** dùng Mẫu 01 Phụ lục VII TT 58/2026, hạn trước 15/01/2028.
+
+Đợt này chỉ đọc các điều về báo cáo, chuyển tiếp và hiệu lực, chưa rà toàn bộ thông tư.
 
 ## 2. Tự xác định diện phải nộp
 
@@ -32,7 +44,7 @@ Doanh nghiệp nhỏ làm văn phòng, dưới 50 người, không cho thuê l�
 ## 3. Kỳ 6 tháng thường bị quên
 
 - Báo cáo **sử dụng lao động** có hai kỳ: trước 05/06 và trước 05/12. Chi tiết tại [10](<10-labor-usage-report.md>).
-- Báo cáo **TNLĐ** có kỳ 6 tháng đầu năm (hạn đầu tháng 7) bên cạnh kỳ năm. Một số hướng dẫn cũng nêu kỳ 6 tháng cho báo cáo **y tế lao động**; kiểm văn bản và hướng dẫn của Sở Y tế địa phương.
+- Báo cáo **TNLĐ** có kỳ 6 tháng đầu năm (hạn đầu tháng 7) bên cạnh kỳ năm. Một số hướng dẫn cũng nêu kỳ 6 tháng cho báo cáo **y tế lao động** theo TT 19/2016. Từ 15/01/2027, TT 58/2026 chỉ quy định báo cáo năm (mục 1a).
 - Khi rà cuối năm, kiểm luôn kỳ 6 tháng đầu đã nộp chưa và có biên nhận không. Nếu phát hiện thiếu kỳ trước, hỏi cơ quan nhận hoặc luật sư cách khắc phục. **Không tự lập hồ sơ lùi ngày.**
 
 ## 4. Nơi nhận và kênh nộp
