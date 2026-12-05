@@ -32,6 +32,7 @@ Dành cho chủ hộ kinh doanh, freelancer, người mới thành lập công t
 | [10 — Báo cáo sử dụng lao động](<references/10-labor-usage-report.md>) | Mẫu 01/PLI: hạn 05/6 và 05/12, kênh nộp Hà Nội (congvieclam, hces.vn), kê khai, ký số, lưu hồ sơ phòng thanh tra; checklist ở `assets/checklist-bao-cao-su-dung-lao-dong.md` |
 | [11 — Báo cáo lao động cuối năm](<references/11-year-end-labor-reports.md>) | 7 báo cáo thường được liệt kê cuối năm: bảng hạn và căn cứ, câu hỏi tự xác định diện phải nộp (DN văn phòng nhỏ thường 5/7), kỳ 6 tháng hay quên, nguồn số liệu, checklist, kinh nghiệm thực tế |
 | [Checklist tuân thủ](<assets/checklist-tuan-thu-doanh-nghiep.md>) | 85 nghĩa vụ thường gặp của DN nhỏ mới thành lập, chia 10 nhóm: câu hỏi tự kiểm, khi nào rà, văn bản để tra (đầu mối), hồ sơ nên lưu; lịch việc trong năm; bài học khi rà |
+| [Checklist thủ tục đăng ký](<assets/checklist-thu-tuc-dang-ky-kinh-doanh.md>) | Thủ tục đăng ký doanh nghiệp và hộ kinh doanh chia 5 nhóm (thành lập · thay đổi · tạm ngừng/giải thể · thủ tục khác · hộ kinh doanh): bảng tra tình huống → thủ tục, hồ sơ chính, bẫy hay gặp, việc làm sau khi có kết quả; ghi chú 9 mẫu DN thay theo TT 121/2026 |
 | `assets/` | Checklist, mẫu điều lệ, bộ câu hỏi tư vấn |
 | `scripts/so_sanh_thue.py` | Tính nhanh thuế % doanh thu vs kê khai |
 | `evals/evals.json` | Bộ kiểm thử gợi ý cho skill |

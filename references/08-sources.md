@@ -99,6 +99,16 @@ Khi có văn bản mới:
 5. Kiểm tra link trong file này (không có link chết).
 6. Nếu thay đổi lớn: cập nhật `evals/evals.json` và chạy lại thử nghiệm.
 
+## Đầu mối thủ tục đăng ký doanh nghiệp, hộ kinh doanh — 05/12/2026
+
+Dùng cho `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`. Chưa đọc bản gốc trong đợt này; nhãn VALIDITY_UNCONFIRMED.
+
+| Văn bản | Nguồn đã xem | Giới hạn |
+|---|---|---|
+| NĐ168/2025/NĐ-CP | Bài tổng hợp biểu mẫu hộ kinh doanh theo NĐ168 trên trang tra cứu pháp luật | Có dự thảo sửa đổi năm 2026 ([xaydungchinhsach.chinhphu.vn](https://xaydungchinhsach.chinhphu.vn/sua-doi-bo-sung-nghi-dinh-so-168-2025-nd-cp-ve-dang-ky-doanh-nghiep-de-xuat-nhieu-diem-moi-119260624094938108.htm)); dự thảo chưa phải luật |
+| TT68/2025/TT-BTC | Trang tổng hợp: Phụ lục I mẫu doanh nghiệp, Phụ lục II mẫu hộ kinh doanh; Mẫu 01, 02, 03, 05 Phụ lục II | Mẫu 04 Phụ lục II (chấm dứt) chưa đối chiếu riêng |
+| TT121/2026/TT-BTC | Bài tổng hợp ngày 21–25/08/2026: thay Mẫu 1–5, 10, 12, 27, 30 và bỏ Mẫu 11 Phụ lục I; không sửa Phụ lục II. Có văn bản hợp nhất 28/2026/VBHN-BTC trên Công báo | Chưa đọc PDF gốc, chưa khoá ngày hiệu lực |
+
 ## Lịch rà soát đề xuất
 
 | Tần suất | Việc |

@@ -1,5 +1,11 @@
 # Changelog
 
+## Chưa phát hành — 2026-12-05
+
+- Thêm `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`: thủ tục đăng ký doanh nghiệp (thành lập 5 loại hình và đơn vị phụ thuộc, thay đổi, tạm ngừng, giải thể, chấm dứt, chuyển đổi, cập nhật, cấp lại, hiệu đính, dừng thủ tục) và hộ kinh doanh cấp xã (9 thủ tục, gồm chuyển hộ lên doanh nghiệp). Mỗi dòng có hồ sơ chính, điều kiện và bẫy hay gặp; thêm bảng tra tình huống → thủ tục và bảng việc phải làm sau khi có kết quả.
+- Ghi nhận TT 121/2026/TT-BTC (21/08/2026) thay Mẫu số 1–5, 10, 12, 27, 30 và bỏ Mẫu số 11 Phụ lục I TT 68/2025; mẫu hộ kinh doanh Phụ lục II không bị thay. Nguồn là bài tổng hợp, nhãn VALIDITY_UNCONFIRMED; số mẫu chưa khoá thì ghi "mẫu tương ứng".
+- Nội dung viết mới, chỉ tham khảo cách chia nhóm thủ tục của một trang cẩm nang cộng đồng không có giấy phép mở; độ trùng cụm 8 từ với nguồn khoảng 6%, chủ yếu là tên mẫu, thuật ngữ luật và thời hạn luật định.
+
 ## 1.4.0 — 2026-12-05 (GitHub Release v1.4.0)
 
 - Thêm `references/11-year-end-labor-reports.md`: 7 báo cáo lao động thường được liệt kê cuối năm (hạn, căn cứ, mức phạt theo bài tổng hợp, nhãn VALIDITY_UNCONFIRMED), câu hỏi tự xác định diện phải nộp, kỳ 6 tháng hay quên, nơi nhận, nguồn số liệu, checklist và 5 kinh nghiệm thực tế ẩn danh.

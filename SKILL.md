@@ -69,6 +69,7 @@ Cuối mỗi câu trả lời tư vấn, **luôn** chèn đúng dòng disclaimer
 | Báo cáo tình hình sử dụng lao động 6 tháng (Mẫu 01/PLI): hạn, kênh nộp, kê khai, ký số, lưu hồ sơ | [10 — Báo cáo sử dụng lao động](<references/10-labor-usage-report.md>) + [checklist](<assets/checklist-bao-cao-su-dung-lao-dong.md>) |
 | Bộ báo cáo lao động cuối năm (7 loại: sử dụng LĐ, biến động LĐ, ATVSLĐ, TNLĐ, y tế LĐ, cho thuê lại LĐ, BHTN): tự xác định diện phải nộp, hạn, kỳ 6 tháng hay quên | [11 — Báo cáo lao động cuối năm](<references/11-year-end-labor-reports.md>) |
 | Checklist tuân thủ 85 nghĩa vụ cho DN nhỏ mới thành lập (câu hỏi tự kiểm, hồ sơ nên lưu, lịch năm, bài học khi rà) | [checklist tuân thủ](<assets/checklist-tuan-thu-doanh-nghiep.md>) |
+| Thủ tục đăng ký DN/HKD theo tình huống (thành lập, thay đổi, tạm ngừng, giải thể, cấp lại, hiệu đính, chuyển HKD lên DN): hồ sơ, mẫu, nơi nộp, việc làm sau khi có kết quả | [checklist thủ tục đăng ký](<assets/checklist-thu-tuc-dang-ky-kinh-doanh.md>) |
 | Mẫu điều lệ, checklist, câu hỏi tư vấn | `assets/` |
 | Đánh giá cổng có điều kiện / mô phỏng TNDN trước ưu đãi | [so_sanh_thue.py](<scripts/so_sanh_thue.py>) — đọc hợp đồng tại [05](<references/05-tax.md>) trước gọi |
 
