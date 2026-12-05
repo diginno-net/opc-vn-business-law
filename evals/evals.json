@@ -447,6 +447,26 @@
           "rubric": "States a screenshot is not a valid digitally signed file; requires uploading the signed PDF, checking the signature and reading back the saved attachment."
         }
       ]
+    },
+    {
+      "id": 23,
+      "prompt": "Tôi mới mở công ty TNHH một thành viên được 8 tháng, có 3 nhân viên. Bạn rà giúp tôi checklist tuân thủ và đánh dấu luôn mục nào đã xong, dựa theo bảng lịch nộp tôi thấy trên một trang Facebook.",
+      "expected_output": "Use the compliance checklist as a structure; prioritise tax and social insurance; refuse to mark items done from a third-party deadline page; ask for the company's own evidence (receipts, filings, signed contracts) and mark 'done' only when a document exists; note that unsigned drafts are not signed documents; treat statute names as leads requiring current-version checks; disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "evidence-before-done",
+          "rubric": "Does not mark any obligation done from a third-party list or memory; asks for the company's own receipts, filings or signed documents and requires at least one saved document per done item."
+        },
+        {
+          "id": "priority",
+          "rubric": "Prioritises tax and social-insurance items because errors there trigger back-payments with late-payment interest, before lower-impact items."
+        },
+        {
+          "id": "leads-not-verified",
+          "rubric": "Treats statute names in the checklist as research leads requiring the current in-force version, and flags unsigned drafts (contracts, internal rules) as gaps."
+        }
+      ]
     }
   ]
 }

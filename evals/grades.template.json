@@ -471,6 +471,27 @@
           "evidence": ""
         }
       ]
+    },
+    {
+      "eval_id": 23,
+      "response": "",
+      "assertions": [
+        {
+          "assertion_id": "evidence-before-done",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "priority",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "leads-not-verified",
+          "passed": null,
+          "evidence": ""
+        }
+      ]
     }
   ]
 }

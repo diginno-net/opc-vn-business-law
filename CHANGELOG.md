@@ -5,6 +5,7 @@
 - Thêm chuyên đề **báo cáo tình hình sử dụng lao động (Mẫu 01/PLI)**: căn cứ, kỳ hạn 05/6 và 05/12, kênh nộp Hà Nội (congvieclam.hanoi.gov.vn, hces.vn), quy tắc kê khai (người có HĐLĐ, chủ sở hữu không HĐLĐ, mã BHXH), ký số và kiểm chữ ký, đọc lại sau khi nộp, lưu hồ sơ phòng thanh tra, các bẫy thường gặp.
 - Thêm asset `checklist-bao-cao-su-dung-lao-dong.md` (checklist A–F, mẫu bảng hồ sơ lưu trữ, lịch sử nộp) và 2 kịch bản đánh giá.
 - Căn cứ nghị định và mức phạt được dẫn qua công văn Sở Nội vụ Hà Nội, gắn nhãn VALIDITY_UNCONFIRMED; chưa đọc lại bản gốc NĐ145/NĐ35/NĐ283.
+- Thêm `assets/checklist-tuan-thu-doanh-nghiep.md`: 85 nghĩa vụ chia 10 nhóm (pháp lý DN, kế toán, thuế, hoá đơn, lao động, ATVSLĐ–PCCC, BHXH–công đoàn, dữ liệu cá nhân, SHTT–hợp đồng, kiểm soát nội bộ), mỗi mục có câu hỏi tự kiểm, khi nào rà, văn bản để tra (đầu mối) và hồ sơ nên lưu; lịch năm; 6 bài học khi rà. Nội dung viết mới, chỉ tham khảo cách chia nhóm của một checklist cộng đồng; không có dữ liệu doanh nghiệp cụ thể.
 
 ## 1.2.0 — 2026-10-30 (cập nhật mã nguồn, chưa tạo GitHub Release)
 
