@@ -167,7 +167,7 @@ Chi tiết: [09 — HKD và hoá đơn](<../references/09-hkd-tax-invoices.md>).
 | Đầu tháng 7 | Báo cáo tai nạn lao động 6 tháng đầu năm (và y tế lao động nếu địa phương yêu cầu) |
 | Cuối quý I | Báo cáo tài chính năm; quyết toán TNDN, TNCN năm trước |
 | Trước 05/06 và 05/12 | Báo cáo tình hình sử dụng lao động 6 tháng ([10](<../references/10-labor-usage-report.md>)) |
-| Theo kỳ báo cáo PCCC | Báo cáo kết quả công tác PCCC nếu cơ sở thuộc diện |
+| Trước 15/06 và 15/12 | Báo cáo kết quả công tác PCCC (mẫu PC04) nếu cơ sở thuộc danh mục quản lý; tự kiểm tra (PC02) mỗi năm một lần (xem kinh nghiệm #57) |
 | Theo công văn địa phương (thường cuối năm) | Quỹ phòng, chống thiên tai; báo cáo tiền lương, thưởng Tết; các biểu khảo sát của phường/xã |
 | Mỗi năm một lần | Gia hạn chữ ký số và tên miền trước ngày hết hạn; khám sức khoẻ; buổi đối thoại với người lao động; rà giấy phép phần mềm |
 
@@ -194,7 +194,7 @@ Ký hiệu nguồn: **[NDT]** là kinh nghiệm của người duy trì skill (d
 - Lưu hoá đơn khám để tính chi phí và làm bằng chứng.
 
 **#57 Phòng cháy chữa cháy** · [NDT] Hà Nội, 12/2026
-- Danh mục cơ sở thuộc diện quản lý (Phụ lục I NĐ105/2025) có mục **trụ sở, nhà làm việc của doanh nghiệp cao từ 2 tầng trở lên hoặc tổng diện tích sàn từ 100 m²**. Cơ sở thuộc diện phải tự kiểm tra hằng năm và gửi báo cáo định kỳ.
+- Danh mục cơ sở thuộc diện quản lý (Phụ lục I NĐ105/2025) có mục **trụ sở, nhà làm việc của doanh nghiệp cao từ 2 tầng trở lên hoặc tổng diện tích sàn từ 100 m²**. Theo Điều 14 khoản 2 NĐ105/2025, cơ sở thuộc diện tự kiểm tra mỗi năm một lần (biên bản mẫu PC02) và gửi báo cáo kết quả công tác PCCC (mẫu PC04) **trước 15/06 và 15/12** cho UBND cấp xã, cơ quan công an, hoặc cập nhật lên cơ sở dữ liệu PCCC.
 - Nếu trụ sở đăng ký là văn phòng dùng chung, nhà người khác, hoặc đội làm việc trong căn hộ chung cư (PCCC do toà nhà lo), hãy **hỏi công an phường xem địa chỉ có trong danh sách cơ sở quản lý không** trước khi tự lập hồ sơ.
 - Không nên tự nộp báo cáo "cho chắc". Nộp là tự nhận là cơ sở thuộc diện, kéo theo nghĩa vụ kiểm tra và báo cáo định kỳ.
 - Khi thuê văn phòng thật từ 2 tầng trở lên, lập hồ sơ PCCC ngay từ đầu.
