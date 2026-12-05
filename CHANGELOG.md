@@ -6,6 +6,7 @@
 - Thêm asset `checklist-bao-cao-su-dung-lao-dong.md` (checklist A–F, mẫu bảng hồ sơ lưu trữ, lịch sử nộp) và 2 kịch bản đánh giá.
 - Căn cứ nghị định và mức phạt được dẫn qua công văn Sở Nội vụ Hà Nội, gắn nhãn VALIDITY_UNCONFIRMED; chưa đọc lại bản gốc NĐ145/NĐ35/NĐ283.
 - Thêm `assets/checklist-tuan-thu-doanh-nghiep.md`: 85 nghĩa vụ chia 10 nhóm (pháp lý DN, kế toán, thuế, hoá đơn, lao động, ATVSLĐ–PCCC, BHXH–công đoàn, dữ liệu cá nhân, SHTT–hợp đồng, kiểm soát nội bộ), mỗi mục có câu hỏi tự kiểm, khi nào rà, văn bản để tra (đầu mối) và hồ sơ nên lưu; lịch năm; 6 bài học khi rà. Nội dung viết mới, chỉ tham khảo cách chia nhóm của một checklist cộng đồng; không có dữ liệu doanh nghiệp cụ thể.
+- Thêm mục **Kinh nghiệm thực tế** (ẩn danh, ghi nơi và thời điểm) cho các mục #4, #16–18, #46, #54, #57, #60–61, #63, #85 và biểu khảo sát phường/xã; mục **Đóng góp kinh nghiệm**, mẫu issue `.github/ISSUE_TEMPLATE/chia-se-kinh-nghiem.md` và nhãn `kinh-nghiem`.
 
 ## 1.2.0 — 2026-10-30 (cập nhật mã nguồn, chưa tạo GitHub Release)
 
