@@ -65,6 +65,7 @@ Chi tiết tại `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`; hash và tran
 
 | Văn bản | Điều khoản | Kết luận và giới hạn |
 |---|---|---|
+| [Luật Doanh nghiệp, hợp nhất 67/VBHN-VPQH](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-67-vbhn-vpqh-45865.htm) | Điều 26, 30, 31, 46, 47, 75, 111, 113, 120, 177, 188, 208 | VERIFIED_SOURCE_TEXT qua văn bản hợp nhất (Luật 59/2020 + 03/2022 + 76/2025). Chưa tìm sửa đổi sau 08/2025 (VALIDITY_UNCONFIRMED). |
 | [NĐ168/2025/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2025-nd-cp-45354.htm) | Các điều liệt kê tại 08 | VERIFIED_SOURCE_TEXT. Hiệu lực 01/07/2025; đã bị NĐ296 sửa từ 23/07/2026. Đọc hai văn bản cùng nhau. |
 | [NĐ296/2026/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-296-2026-nd-cp-470177.htm) | Toàn văn | VERIFIED_SOURCE_TEXT. Hiệu lực 23/07/2026. Chưa tìm sửa đổi sau đó (VALIDITY_UNCONFIRMED từ 05/12/2026). |
 | TT68/2025/TT-BTC, sửa bởi TT121/2026/TT-BTC | Danh mục mẫu PL I, PL II; TT121 Điều 1–3 | VERIFIED_SOURCE_TEXT qua văn bản hợp nhất 28/2026/VBHN-BTC trên Công báo. Mẫu DN 1–5, 10, 12, 27, 30 bản mới từ 21/08/2026; Mẫu 11 bãi bỏ; PL II không đổi. |

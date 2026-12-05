@@ -30,11 +30,12 @@ else
 fi
 
 # 3. Email / so dien thoai — chi cho phep dia chi bao loi cong khai trong SKILL.md
+#    (va khi cau tra loi eval trich lai dia chi do trong evals/results/)
 #    va email chung cua co quan nha nuoc (.gov.vn) trong danh ba So Noi vu.
 say "== 3. Email / so dien thoai"
 if grep -rnoE "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|(^|[^0-9])(0|\+84)(3|5|7|8|9)[0-9]{8}([^0-9]|$)" . \
   --exclude-dir=.git --exclude-dir=dist --exclude-dir=launch --exclude="audit_public.sh" \
-  | grep -vE '^\./SKILL\.md:[0-9]+:work@diginno\.net$' \
+  | grep -vE '^\./(SKILL\.md|evals/results/[^:]+\.json):[0-9]+:work@diginno\.net$' \
   | grep -vE '^\./assets/danh-ba-so-noi-vu-34-tinh\.md:[0-9]+:[A-Za-z0-9._-]+@([a-z0-9-]+\.)+gov\.vn$'; then
   fail "co email/so dien thoai"
 else

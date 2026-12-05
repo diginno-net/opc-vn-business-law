@@ -2,6 +2,12 @@
 
 Tài liệu dành cho người duy trì skill. Trước khi phát hành, chạy qua checklist bên dưới.
 
+## Kiểm chứng sau 1.5.0 — 05/12/2026 (trên main, chưa phát hành)
+
+- **Luật Doanh nghiệp:** đọc Văn bản hợp nhất 67/VBHN-VPQH (Luật 59/2020 + 03/2022 + 76/2025) từ PDF Công báo; xác minh toàn bộ dữ kiện [LDN] trong checklist thủ tục đăng ký (Điều 26, 30, 31, 46, 47, 75, 111, 113, 120, 177, 188, 208), không có dòng nào sai; bổ sung hạn đăng ký giảm vốn 30 ngày khi góp thiếu, hạn thanh toán cổ phần 90 ngày, nơi gửi quyết định giải thể, thứ tự trả nợ.
+- **Chạy bộ semantic 25 tình huống lần đầu** (`evals/results/2026-12-05-v1.5.0-e11060b.json`): người trả lời là subagent `claude-opus-5-5` chỉ đọc bản chụp skill commit `e11060b` (không có evals/tests, không có web). Người chấm là subagent `claude-opus-5-5` khác, độc lập, đối chiếu rubric, skill và bản trích văn bản gốc. `run_evals.py --grades`: schema hợp lệ; **77 assertion: 73 đạt, 4 trượt; 21/25 tình huống đạt trọn**. Trượt: 8 `annualization` (quy đổi doanh thu kỳ ngắn, DN mới), 9 `industry-not-vat` (không giải thích 5%/2% là tỷ lệ GTGT/thuế hộ), 14 `domain-validation` (công cụ vẫn tính khi thu nhập > doanh thu), 15 `verify-error` (đề xuất sửa lỗi khi chưa đối chiếu nguồn).
+- **Giới hạn:** người trả lời và người chấm cùng họ mô hình, có thể cùng điểm mù; đây là một lượt chạy, không phải tỷ lệ chính xác của skill. Kết quả gắn với commit và mô hình nêu trên.
+
 ## Kiểm chứng 1.5.0 — chạy local 05/12/2026, phát hành GitHub Release v1.5.0
 
 - Thêm `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`, `assets/danh-ba-so-noi-vu-34-tinh.md`, kịch bản đánh giá 25; cập nhật 00, 08, SKILL, README; audit cho phép email `.gov.vn` chỉ trong file danh bạ.

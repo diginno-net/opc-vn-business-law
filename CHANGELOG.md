@@ -2,6 +2,11 @@
 
 ## Chưa phát hành — 2026-12-05
 
+- Checklist thủ tục đăng ký: xác minh các dữ kiện Luật Doanh nghiệp (trước gắn [LDN]) với văn bản hợp nhất 67/VBHN-VPQH, thay nhãn bằng số điều; bổ sung đăng ký giảm vốn trong 30 ngày khi góp thiếu (Điều 47, 75), thanh toán cổ phần 90 ngày (Điều 113), gửi và niêm yết quyết định giải thể, thứ tự trả nợ (Điều 208). Cập nhật 00, 08.
+- Lưu kết quả lượt chạy semantic đầu tiên: `evals/results/2026-12-05-v1.5.0-e11060b.json` (73/77 assertion, 21/25 tình huống). Audit cho phép địa chỉ báo lỗi công khai khi được trích trong `evals/results/`.
+
+## Chưa phát hành — 2026-12-05
+
 - Thêm link **template Lark Base** cho checklist tuân thủ (README, đầu `assets/checklist-tuan-thu-doanh-nghiep.md`): 85 mục, 10 nhóm, ưu tiên gợi ý P0/P1/P2, cột kinh nghiệm thực tế 54 mục (ẩn danh), lịch năm, 15 văn bản mới kèm mức kiểm. Link công khai chỉ xem; người dùng tạo bản sao để điền. Nội dung template viết mới, không dùng câu chữ của checklist cộng đồng.
 
 ## 1.5.0 — 2026-12-05 (GitHub Release v1.5.0)

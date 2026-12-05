@@ -55,6 +55,14 @@ Use the full template rather than this intentionally incomplete format illustrat
 
 Reports show calculator case counts separately from supplied semantic assertion/eval counts and per-eval pass/fail counts. Exit codes: **0** all executed checks/supplied judgments pass; **1** calculator failure or a supplied false judgment; **2** malformed eval/grades input. No network/API credentials or third-party Python packages are needed.
 
+## Recorded runs
+
+| Date | Skill commit | Responder | Grader | Result |
+|---|---|---|---|---|
+| 2026-12-05 | `e11060b` (v1.5.0 + Lark link) | `claude-opus-5-5` subagent, skill snapshot only, no web | separate `claude-opus-5-5` subagent with primary-source extracts | 73/77 assertions, 21/25 evals fully passed — [results](results/2026-12-05-v1.5.0-e11060b.json) |
+
+Same model family for responder and grader; treat as a single run, not an accuracy rate.
+
 ## Semantic review emphasis
 
 - Missing-context gating before method recommendations, especially original eval 5.
