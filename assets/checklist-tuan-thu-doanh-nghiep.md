@@ -4,6 +4,8 @@
 >
 > Khung chủ đề tham khảo cách chia nhóm của một checklist cộng đồng. Toàn bộ câu hỏi, cột hồ sơ và bài học do người duy trì skill viết lại từ kinh nghiệm vận hành. as_of: 05/12/2026.
 
+**Dùng trên Lark Base:** [Template — Checklist tuân thủ doanh nghiệp mới](https://due-tmdt46k.sg.larksuite.com/base/QgygbUHdcasUbJsBOk5lwJicgnX). Mở link, bấm **•••** → **Tạo bản sao** để có bản riêng rồi mới điền; không cần quyền sửa bản gốc. Template có đủ 85 mục, 10 nhóm, ưu tiên gợi ý P0/P1/P2, cột *Kinh nghiệm thực tế* cho 54 mục, lịch năm, 15 văn bản mới kèm mức kiểm, bảng việc cần làm và bảng hồ sơ chứng từ liên kết sẵn, tiến độ tự tính theo nhóm.
+
 ## Cách dùng
 
 1. Đi từng mục, trả lời câu hỏi tự kiểm **bằng hồ sơ của chính công ty**, không trả lời bằng trí nhớ.

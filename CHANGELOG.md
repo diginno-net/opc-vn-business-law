@@ -1,5 +1,9 @@
 # Changelog
 
+## Chưa phát hành — 2026-12-05
+
+- Thêm link **template Lark Base** cho checklist tuân thủ (README, đầu `assets/checklist-tuan-thu-doanh-nghiep.md`): 85 mục, 10 nhóm, ưu tiên gợi ý P0/P1/P2, cột kinh nghiệm thực tế 54 mục (ẩn danh), lịch năm, 15 văn bản mới kèm mức kiểm. Link công khai chỉ xem; người dùng tạo bản sao để điền. Nội dung template viết mới, không dùng câu chữ của checklist cộng đồng.
+
 ## 1.5.0 — 2026-12-05 (GitHub Release v1.5.0)
 
 - Thêm `assets/checklist-thu-tuc-dang-ky-kinh-doanh.md`: 29 thủ tục đăng ký doanh nghiệp (thành lập 5 loại hình, chi nhánh/VPĐD/địa điểm, thay đổi, tạm ngừng, giải thể, chấm dứt, chuyển đổi, cập nhật, cấp lại, hiệu đính, dừng thủ tục) và hộ kinh doanh cấp xã (9 thủ tục, gồm chuyển hộ lên doanh nghiệp). Mỗi dòng có số mẫu, hồ sơ chính, thời hạn, bẫy hay gặp và căn cứ; thêm quy tắc cho agent, bảng tra tình huống, bảng việc phải làm sau khi có kết quả.
