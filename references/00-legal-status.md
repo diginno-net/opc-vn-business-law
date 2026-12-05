@@ -34,6 +34,18 @@ Chi tiết nhánh áp dụng tại [09 — HKD và hóa đơn](<09-hkd-tax-invoi
 
 **Khoảng trống:** mới đối chiếu một phần thủ tục/mẫu quản lý thuế sau 01/07/2026; toàn bộ thuế suất GTGT, cơ chế hoàn/đối trừ nộp thay, chế tài và chuỗi sửa đổi tiếp theo chưa khóa toàn diện. Tài liệu không cho phép tự phát hành/sửa hóa đơn thật.
 
+## Lao động: báo cáo tình hình sử dụng lao động — đợt 05/12/2026
+
+Chi tiết tại [10 — Báo cáo sử dụng lao động](<10-labor-usage-report.md>). Phạm vi: Hà Nội, kỳ cuối năm 2026. Căn cứ nghị định được **dẫn qua công văn hướng dẫn**, chưa đọc lại bản gốc trong đợt này.
+
+| Văn bản | Điều khoản | Kết luận và giới hạn |
+|---|---|---|
+| NĐ145/2020/NĐ-CP, sửa bởi NĐ35/2022/NĐ-CP | NĐ145 Điều 4 (sửa bởi khoản 1 Điều 73 NĐ35); Mẫu 01/PLI Phụ lục I | VALIDITY_UNCONFIRMED. Báo cáo định kỳ 6 tháng, trước 05/06 và 05/12. Dẫn tại CV 8865/SNV-VLATLĐ; chưa đối chiếu bản gốc và chuỗi sửa đổi sau 2022. |
+| CV 8865/SNV-VLATLĐ ngày 17/11/2026 (Sở Nội vụ Hà Nội) | Toàn văn (văn bản hành chính) | Đã đọc bản PDF do UBND phường chuyển. Chỉ áp dụng kỳ cuối 2026 tại Hà Nội: kênh congvieclam.hanoi.gov.vn, file ký số hoặc scan ký đóng dấu, sửa được trước hạn. Không phải văn bản quy phạm. |
+| Thông báo Trung tâm Dịch vụ việc làm Hà Nội ngày 26/11/2026 | Hướng dẫn kênh chuyên trách hces.vn | Đã đọc trên congvieclam.hanoi.gov.vn. hces.vn là kênh chính thức chạy song song, đăng nhập MST + email + SĐT. |
+| NĐ283/2026/NĐ-CP | Điểm c khoản 2 Điều 11 (mức phạt không báo cáo) | VALIDITY_UNCONFIRMED. Mức 5–10 triệu đồng chỉ được dẫn tại chú thích CV 8865; chưa đọc bản gốc, chưa xác định mức cho tổ chức. |
+| CV 1804/BHXH-QLT | Mã số BHXH = số định danh cá nhân từ 01/08/2025 | VALIDITY_UNCONFIRMED. Dẫn qua hướng dẫn kê khai; chưa đọc bản gốc. |
+
 ## Danh mục lịch sử 17/10/2026 — chưa được rà soát toàn diện lại
 
 Bảng dưới là **đầu mối tra cứu**, không phải xác nhận hiệu lực tại 28/10. Nhất là đăng ký doanh nghiệp, GTGT, BHXH và toàn bộ sửa đổi luật doanh nghiệp: kiểm nguồn hiện hành trước khi dùng.

@@ -9,12 +9,13 @@ description: >-
   "hộ kinh doanh lên công ty", "có cần kế toán trưởng/Chủ tịch không", "điều lệ công ty",
   "thuế hộ kinh doanh hay doanh nghiệp", "thuế hộ kinh doanh", "xuất hóa đơn",
   "hóa đơn máy tính tiền", "hóa đơn sai", "Điều 20 khoản 8", "luật phát triển doanh nghiệp
-  nhỏ và vừa", hoặc cần checklist pháp lý/thuế cho chủ doanh nghiệp nhỏ.
+  nhỏ và vừa", "báo cáo tình hình sử dụng lao động", "Mẫu 01/PLI", "congvieclam",
+  "hces.vn", hoặc cần checklist pháp lý/thuế/lao động cho chủ doanh nghiệp nhỏ.
   Không tư vấn tranh chấp, tố tụng, M&A, đầu tư nước ngoài, phá sản — chuyển luật sư.
 license: CC-BY-4.0
 metadata:
   author: Diginno
-  version: 1.2.0
+  version: 1.3.0
   category: business-ops/functions
   jurisdiction: VN
   as_of: 2026-10-30
@@ -63,6 +64,7 @@ Cuối mỗi câu trả lời tư vấn, **luôn** chèn đúng dòng disclaimer
 | Cờ đỏ, rủi ro, khi nào phải dừng và chuyển luật sư | `references/07-risk-and-red-flags.md` |
 | Nguồn chính thức và cách kiểm chứng | `references/08-sources.md` |
 | Thuế HKD/cá nhân kinh doanh, doanh thu đa kênh, hóa đơn điện tử và hóa đơn sai | [09 — HKD và hóa đơn](<references/09-hkd-tax-invoices.md>) |
+| Báo cáo tình hình sử dụng lao động 6 tháng (Mẫu 01/PLI): hạn, kênh nộp, kê khai, ký số, lưu hồ sơ | [10 — Báo cáo sử dụng lao động](<references/10-labor-usage-report.md>) + [checklist](<assets/checklist-bao-cao-su-dung-lao-dong.md>) |
 | Mẫu điều lệ, checklist, câu hỏi tư vấn | `assets/` |
 | Đánh giá cổng có điều kiện / mô phỏng TNDN trước ưu đãi | [so_sanh_thue.py](<scripts/so_sanh_thue.py>) — đọc hợp đồng tại [05](<references/05-tax.md>) trước gọi |
 

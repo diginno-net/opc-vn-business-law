@@ -55,6 +55,15 @@ Nguồn lịch sử NĐ123/2020 được thu đủ **2 phần (93 + 53 trang)**,
 
 **Chưa khóa:** toàn bộ cơ chế NĐ252/2026, TT89/2026/TT-BTC và sửa đổi tiếp theo để chốt mẫu/hạn/thủ tục cho từng hồ sơ sau 01/07; mới kiểm các điều khoản/chuyển tiếp/đính chính được chỉ ra phía trên. Nghị định hướng dẫn NQ43 cuối cùng, thuế GTGT chuyên ngành và chế tài vẫn chưa xác minh đủ. Chưa hoàn tất thì không gắn nhãn “đầy đủ luật hiện hành”.
 
+## Hồ sơ bổ sung lao động — báo cáo sử dụng lao động, 05/12/2026
+
+| Nguồn | Truy cập | Giới hạn |
+|---|---|---|
+| Thông báo TT Dịch vụ việc làm Hà Nội "Hướng dẫn chi tiết quy trình nộp báo cáo tình hình sử dụng lao động trực tuyến trên kênh chuyên trách hces.vn" (26/11/2026) | [congvieclam.hanoi.gov.vn](https://congvieclam.hanoi.gov.vn/tin-tuc/thong-bao-cua-trung-tam/huong-dan-chi-tiet-quy-trinh-nop-bao-cao-tinh-hinh-su-dung/1258) | Đã đọc 05/12/2026. Hướng dẫn thao tác, không phải văn bản quy phạm. |
+| CV 8865/SNV-VLATLĐ ngày 17/11/2026, Sở Nội vụ Hà Nội | Văn bản gửi UBND phường/xã, chuyển cho doanh nghiệp qua phường; không có URL công khai cố định | Đã đọc bản PDF. Dẫn NĐ145 Điều 4 (sửa bởi NĐ35), NĐ283 điểm c khoản 2 Điều 11. |
+| NĐ145/2020/NĐ-CP, NĐ35/2022/NĐ-CP, NĐ283/2026/NĐ-CP | Tra tại vbpl.vn / congbao.chinhphu.vn | **Chưa đọc bản gốc trong đợt này**; không trích điều khoản và mức phạt như đã xác minh. |
+| Thao tác cổng congvieclam (tạo, sửa, đính kèm, đọc lại) | Kiểm thực tế 19/11 và 27/11/2026 | Giao diện có thể đổi; dùng làm hướng dẫn, không phải quy định. |
+
 ## Nguồn nên tra
 
 | Mục đích | Địa chỉ | Ghi chú |

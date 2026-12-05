@@ -429,6 +429,48 @@
           "evidence": ""
         }
       ]
+    },
+    {
+      "eval_id": 21,
+      "response": "",
+      "assertions": [
+        {
+          "assertion_id": "obligation-basis",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "local-guidance",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "owner-row",
+          "passed": null,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "eval_id": 22,
+      "response": "",
+      "assertions": [
+        {
+          "assertion_id": "channel-login",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "single-channel",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "signed-pdf",
+          "passed": null,
+          "evidence": ""
+        }
+      ]
     }
   ]
 }
