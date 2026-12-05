@@ -170,6 +170,65 @@ Chi tiết: [09 — HKD và hoá đơn](<../references/09-hkd-tax-invoices.md>).
 | Theo công văn địa phương (thường cuối năm) | Quỹ phòng, chống thiên tai; báo cáo tiền lương, thưởng Tết; các biểu khảo sát của phường/xã |
 | Mỗi năm một lần | Gia hạn chữ ký số và tên miền trước ngày hết hạn; khám sức khoẻ; buổi đối thoại với người lao động; rà giấy phép phần mềm |
 
+## Kinh nghiệm thực tế theo từng mục
+
+Phần này là **chuyện đã làm thật**, không phải quy định. Mỗi đoạn ghi rõ nơi và thời điểm, vì thủ tục khác nhau theo địa phương và thay đổi theo năm. Đọc để biết chỗ hay vấp, rồi vẫn phải kiểm văn bản và công văn của nơi mình. Muốn góp kinh nghiệm, xem mục **Đóng góp kinh nghiệm** cuối file.
+
+Ký hiệu nguồn: **[NDT]** là kinh nghiệm của người duy trì skill (doanh nghiệp nhỏ, Hà Nội, năm 2026). Đóng góp của cộng đồng ghi **[CĐ #số-issue]**.
+
+**#4 Đăng ký thay đổi thông tin, chủ sở hữu hưởng lợi** · [NDT] Hà Nội, 10/2026
+- Cuối 2026 có nhiều thông báo đôn đốc kê khai chủ sở hữu hưởng lợi, kèm báo giá dịch vụ kê khai hộ.
+- Công ty TNHH một thành viên do một cá nhân sở hữu thường **đã nộp danh sách chủ sở hữu hưởng lợi trong hồ sơ thành lập**. Hãy hỏi đơn vị đã làm hồ sơ, hoặc tra trên cổng, xem dữ liệu đã có chưa, trước khi trả phí kê khai lại.
+- Nghĩa vụ còn lại: lưu danh sách, báo khi có thay đổi trong thời hạn luật định.
+
+**#16–#18 Tờ khai GTGT, TNCN, tạm nộp TNDN** · [NDT] Hà Nội, quý III/2026
+- Tờ khai ký bằng dịch vụ ký số từ xa có thể phải xác thực nhiều lần trên điện thoại. Hãy hẹn giờ với kế toán để không lỡ hạn.
+- Nộp tiền xong thì **nhờ kế toán tra sổ nghĩa vụ** trên cổng thuế để chắc khoản tiền đã được ghi nhận, không chỉ giữ giấy nộp tiền.
+- Khoản nộp thừa kỳ trước có thể được bù trừ sang kỳ sau. Hỏi rõ số sau bù trừ trước khi chuyển tiền.
+- Doanh nghiệp nhỏ đăng ký lần đầu có thể thuộc diện **miễn TNDN có thời hạn** (xem [00](<../references/00-legal-status.md>), NQ198/2025). Xin kế toán xác nhận căn cứ bằng văn bản và lưu lại, để biết vì sao không tạm nộp.
+
+**#54 Khám sức khoẻ định kỳ** · [NDT] Hà Nội, 10–11/2026
+- Phường đề nghị doanh nghiệp cập nhật số người đã khám vào biểu theo dõi chung của Sở Y tế. Khi biểu chung quá tải, phường mở biểu riêng cho các doanh nghiệp trên địa bàn. Kiểm trước khi nhập để không nhập trùng.
+- Một số cơ sở khám đưa kết quả lên **sổ sức khoẻ điện tử trên VNeID**. Kiểm từng người đã có dữ liệu chưa.
+- Lưu hoá đơn khám để tính chi phí và làm bằng chứng.
+
+**#57 Phòng cháy chữa cháy** · [NDT] Hà Nội, 12/2026
+- Danh mục cơ sở thuộc diện quản lý (Phụ lục I NĐ105/2025) có mục **trụ sở, nhà làm việc của doanh nghiệp cao từ 2 tầng trở lên hoặc tổng diện tích sàn từ 100 m²**. Cơ sở thuộc diện phải tự kiểm tra hằng năm và gửi báo cáo định kỳ.
+- Nếu trụ sở đăng ký là văn phòng dùng chung, nhà người khác, hoặc đội làm việc trong căn hộ chung cư (PCCC do toà nhà lo), hãy **hỏi công an phường xem địa chỉ có trong danh sách cơ sở quản lý không** trước khi tự lập hồ sơ.
+- Không nên tự nộp báo cáo "cho chắc". Nộp là tự nhận là cơ sở thuộc diện, kéo theo nghĩa vụ kiểm tra và báo cáo định kỳ.
+- Khi thuê văn phòng thật từ 2 tầng trở lên, lập hồ sơ PCCC ngay từ đầu.
+
+**#60–#61 Báo tăng, báo giảm, nộp BHXH** · [NDT] Hà Nội, 2026
+- Cuối 2026, một số BHXH cơ sở ở Hà Nội **đổi mã đơn vị** của doanh nghiệp. Nội dung chuyển khoản nộp tiền phải dùng mã mới theo đúng cú pháp cơ quan BHXH đưa. Sau khi nộp, đối chiếu tờ C12 kỳ sau xem tiền đã vào đúng mã, không bị treo.
+- Ứng dụng ngân hàng có thể tự bỏ ký tự đặc biệt (dấu "+") trong nội dung chuyển khoản. Lưu ảnh giao dịch và báo kế toán nếu cú pháp bị biến dạng.
+- Người nghỉ việc: báo giảm thường kèm truy thu BHYT của tháng nghỉ. Đơn đề nghị chốt sổ có thể phải gửi bản giấy. Hãy **theo dõi đến khi có kết quả chốt sổ** và báo lại cho người lao động; đừng dừng ở bước đã gửi.
+
+**#63 Kinh phí công đoàn** · [NDT] Hà Nội, 2026
+- Chưa có công đoàn cơ sở vẫn phải nộp kinh phí công đoàn vào tài khoản của liên đoàn lao động cấp trên.
+- Theo quyết định của liên đoàn lao động địa phương, đơn vị chưa có công đoàn cơ sở có thể được **dùng lại một phần** kinh phí đã nộp cho chăm lo người lao động, nhưng phải lập dự toán và quyết toán theo mẫu. Xin mẫu và hạn từ liên đoàn lao động trước khi chi.
+- Đối chiếu từng kỳ đã nộp với sổ ngân hàng; giao dịch nộp gộp nhiều tháng dễ bị hiểu sai.
+
+**#85 Quỹ phòng, chống thiên tai** · [NDT] Hà Nội, 11/2026
+- Mức đóng của doanh nghiệp tính theo tổng tài sản trên báo cáo tài chính năm trước, có mức tối thiểu. **Doanh nghiệp mới chưa có báo cáo tài chính năm trước** thì hỏi phường áp mức nào. Phần người lao động thu theo mức trong công văn của phường.
+- Phường có thể **đổi tài khoản nhận giữa đợt thu** (chuyển đơn vị thu). Kiểm thông báo mới nhất và gọi xác nhận số tài khoản trước khi chuyển.
+- Tài khoản kho bạc có thể không có trong danh sách chuyển nhanh qua mã QR. Khi đó dùng chuyển khoản thường, ghi nội dung theo mẫu công văn.
+- Không có hoá đơn. Bộ chứng từ ghi chi phí gồm uỷ nhiệm chi, công văn yêu cầu thu và thông báo tài khoản.
+- Kế toán dịch vụ và phường có thể tính số người lao động khác nhau (có tính giám đốc hay không). Hỏi rõ căn cứ; nếu đã nộp theo một cách thì ghi lại lý do.
+
+**Báo cáo tình hình sử dụng lao động (#46)** · [NDT] Hà Nội, 11/2026. Xem kinh nghiệm chi tiết ở [references/10](<../references/10-labor-usage-report.md>), mục "Bẫy đã gặp".
+
+**Biểu khảo sát của phường/xã (không có số mục)** · [NDT] Hà Nội, 12/2026
+- Phường thường nhờ "toàn bộ doanh nghiệp" điền biểu dữ liệu cho Sở. Hãy đọc công văn gốc kèm theo để biết **đối tượng thật**. Ví dụ, biểu dữ liệu cơ sở sản xuất công nghiệp chỉ áp cho ngành chế biến, chế tạo; doanh nghiệp dịch vụ không cần điền.
+
+## Đóng góp kinh nghiệm
+
+Kinh nghiệm thực tế giúp người sau đỡ vấp. Cách góp:
+
+1. Mở GitHub issue theo mẫu **"Chia sẻ kinh nghiệm tuân thủ"** (hoặc gửi pull request sửa trực tiếp mục trên).
+2. Ghi: **số mục** trong checklist; **tỉnh/thành và thời điểm**; **chuyện đã xảy ra**; **cách xử lý**; **nguồn** (số công văn, đường dẫn thông báo chính thức) nếu có.
+3. **Ẩn danh trước khi gửi**: không ghi tên công ty, mã số thuế, địa chỉ, tên người, số tiền gắn với cá nhân, ảnh có thông tin định danh.
+4. Kinh nghiệm được ghi kèm nhãn **[CĐ #số-issue]**, không coi là quy định. Người duy trì sẽ đối chiếu nguồn trước khi đưa vào.
+
 ## Bài học khi rà (từ kinh nghiệm vận hành)
 
 1. **Tra hồ sơ của chính công ty trước rồi mới kết luận.** Gồm việc theo dõi đã đóng, chứng từ, ghi chú họp, tin nhắn với kế toán và phường. Bài đăng mạng xã hội hay trang tổng hợp hạn nộp của bên thứ ba chỉ là đầu mối; dùng chúng để báo trạng thái thì rất dễ báo sai việc đã làm thành chưa làm.

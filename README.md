@@ -153,8 +153,11 @@ Ghi công đề xuất:
 3. Chạy đủ ba lệnh ở mục **Kiểm tra**; với câu trả lời skill, chấm rubric riêng theo hướng dẫn eval.
 4. Mở pull request mô tả văn bản/nguồn thay đổi.
 
+**Góp kinh nghiệm thực tế (không cần sửa code):** mở issue theo mẫu *Chia sẻ kinh nghiệm tuân thủ* — ghi số mục trong [checklist tuân thủ](<assets/checklist-tuan-thu-doanh-nghiep.md>), tỉnh/thành, thời điểm, chuyện đã xảy ra, cách xử lý và nguồn. Ẩn danh trước khi gửi. Kinh nghiệm được đưa vào mục *Kinh nghiệm thực tế* với nhãn [CĐ #số-issue] sau khi đối chiếu nguồn.
+
 ## Phiên bản
 
+- **1.3.0** — 05/12/2026 — thêm báo cáo tình hình sử dụng lao động (Mẫu 01/PLI), checklist tuân thủ 85 nghĩa vụ kèm kinh nghiệm thực tế và mẫu issue góp kinh nghiệm; 3 kịch bản đánh giá. Bản cập nhật mã nguồn, **chưa tạo tag/GitHub Release 1.3.0**; căn cứ lao động dẫn qua công văn, chưa đọc lại bản gốc.
 - **1.2.0** — 30/10/2026 — bổ sung HKD và hóa đơn điện tử, routing và 5 kịch bản đánh giá; hoàn thiện/kiểm thử local 31/10. Bản cập nhật mã nguồn, **chưa tạo tag/GitHub Release 1.2.0**; nguồn đã đọc không đồng nghĩa khóa toàn bộ hiệu lực.
 - **1.1.0** — 28–29/10/2026 — kiểm điều kiện thuế trước mô phỏng, bỏ mặc định tỷ lệ, bổ sung TT99 và nguồn miễn/giảm 2026, regression test và rubric; đã tích hợp main, không đồng nghĩa tạo GitHub Release.
 - **1.0.2** — 18/10/2026 — cập nhật link repo public, giữ nguyên nội dung pháp lý.
