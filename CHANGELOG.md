@@ -1,5 +1,10 @@
 # Changelog
 
+## Chưa phát hành — 2026-12-05
+
+- Thêm `references/11-year-end-labor-reports.md`: 7 báo cáo lao động thường được liệt kê cuối năm (hạn, căn cứ, mức phạt theo bài tổng hợp, nhãn VALIDITY_UNCONFIRMED), câu hỏi tự xác định diện phải nộp, kỳ 6 tháng hay quên, nơi nhận, nguồn số liệu, checklist và 5 kinh nghiệm thực tế ẩn danh.
+- Lịch năm trong checklist tuân thủ: tách hạn 10/01 và 15/01, thêm mốc đầu tháng 7 cho báo cáo TNLĐ 6 tháng.
+
 ## 1.3.0 — 2026-12-05 (GitHub Release v1.3.0; gộp các thay đổi 1.1.0 và 1.2.0 chưa từng phát hành)
 
 - Thêm chuyên đề **báo cáo tình hình sử dụng lao động (Mẫu 01/PLI)**: căn cứ, kỳ hạn 05/6 và 05/12, kênh nộp Hà Nội (congvieclam.hanoi.gov.vn, hces.vn), quy tắc kê khai (người có HĐLĐ, chủ sở hữu không HĐLĐ, mã BHXH), ký số và kiểm chữ ký, đọc lại sau khi nộp, lưu hồ sơ phòng thanh tra, các bẫy thường gặp.

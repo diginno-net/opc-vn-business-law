@@ -46,6 +46,18 @@ Chi tiết tại [10 — Báo cáo sử dụng lao động](<10-labor-usage-repo
 | NĐ283/2026/NĐ-CP | Điểm c khoản 2 Điều 11 (mức phạt không báo cáo) | VALIDITY_UNCONFIRMED. Mức 5–10 triệu đồng chỉ được dẫn tại chú thích CV 8865; chưa đọc bản gốc, chưa xác định mức cho tổ chức. |
 | CV 1804/BHXH-QLT | Mã số BHXH = số định danh cá nhân từ 01/08/2025 | VALIDITY_UNCONFIRMED. Dẫn qua hướng dẫn kê khai; chưa đọc bản gốc. |
 
+## Lao động: bộ báo cáo lao động cuối năm — đợt 05/12/2026
+
+Chi tiết tại [11 — Báo cáo lao động cuối năm](<11-year-end-labor-reports.md>). Căn cứ và mức phạt **dẫn qua bài tổng hợp của bên thứ ba và trang hướng dẫn thủ tục**; chưa đọc bản gốc trong đợt này.
+
+| Văn bản | Điều khoản | Kết luận và giới hạn |
+|---|---|---|
+| TT 07/2016/TT-BLĐTBXH | Điều 10; Phụ lục II | VALIDITY_UNCONFIRMED. Báo cáo công tác ATVSLĐ năm, trước 10/01 năm sau. |
+| NĐ 39/2016/NĐ-CP | Điều 24; Phụ lục XII | VALIDITY_UNCONFIRMED. Báo cáo TNLĐ 6 tháng và năm, kể cả khi không có vụ nào. |
+| TT 19/2016/TT-BYT | Điều 10; Phụ lục 8 | VALIDITY_UNCONFIRMED. Báo cáo y tế lao động; nơi nhận sau sắp xếp hành chính cần hỏi lại. |
+| Luật Việc làm và nghị định hướng dẫn | Thông báo biến động lao động; báo cáo tham gia BHTN | VALIDITY_UNCONFIRMED. Biến động chỉ khi tăng/giảm từ 50 người; BHTN trước 15/01. Chưa kiểm số hiệu nghị định hướng dẫn hiện hành. |
+| NĐ 283/2026/NĐ-CP | Các điều về xử phạt báo cáo lao động, ATVSLĐ | VALIDITY_UNCONFIRMED. Mức phạt chỉ dẫn qua bài tổng hợp; không trích cho khách khi chưa kiểm bản gốc. |
+
 ## Danh mục lịch sử 17/10/2026 — chưa được rà soát toàn diện lại
 
 Bảng dưới là **đầu mối tra cứu**, không phải xác nhận hiệu lực tại 28/10. Nhất là đăng ký doanh nghiệp, GTGT, BHXH và toàn bộ sửa đổi luật doanh nghiệp: kiểm nguồn hiện hành trước khi dùng.

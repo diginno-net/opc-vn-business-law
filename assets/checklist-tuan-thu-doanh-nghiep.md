@@ -163,7 +163,8 @@ Chi tiết: [09 — HKD và hoá đơn](<../references/09-hkd-tax-invoices.md>).
 |---|---|
 | Hằng tháng | Nộp BHXH, BHYT, BHTN và kinh phí công đoàn (nếu theo tháng); báo tăng/giảm; khai GTGT, TNCN nếu khai theo tháng |
 | Sau mỗi quý | Khai GTGT, TNCN theo quý; tạm nộp TNDN |
-| Đầu tháng 1 | Báo cáo ATVSLĐ, tai nạn lao động, y tế lao động năm trước; báo cáo BHTN (theo hướng dẫn địa phương) |
+| Đầu tháng 1 | Báo cáo ATVSLĐ, tai nạn lao động, y tế lao động năm trước (trước 10/01); báo cáo BHTN (trước 15/01). Xác định diện phải nộp: [11](<../references/11-year-end-labor-reports.md>) |
+| Đầu tháng 7 | Báo cáo tai nạn lao động 6 tháng đầu năm (và y tế lao động nếu địa phương yêu cầu) |
 | Cuối quý I | Báo cáo tài chính năm; quyết toán TNDN, TNCN năm trước |
 | Trước 05/06 và 05/12 | Báo cáo tình hình sử dụng lao động 6 tháng ([10](<../references/10-labor-usage-report.md>)) |
 | Theo kỳ báo cáo PCCC | Báo cáo kết quả công tác PCCC nếu cơ sở thuộc diện |
