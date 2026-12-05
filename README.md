@@ -157,7 +157,7 @@ Ghi công đề xuất:
 
 ## Phiên bản
 
-- **1.3.0** — 05/12/2026 — thêm báo cáo tình hình sử dụng lao động (Mẫu 01/PLI), checklist tuân thủ 85 nghĩa vụ kèm kinh nghiệm thực tế và mẫu issue góp kinh nghiệm; 3 kịch bản đánh giá. Bản cập nhật mã nguồn, **chưa tạo tag/GitHub Release 1.3.0**; căn cứ lao động dẫn qua công văn, chưa đọc lại bản gốc.
+- **1.3.0** — 05/12/2026 — thêm báo cáo tình hình sử dụng lao động (Mẫu 01/PLI), checklist tuân thủ 85 nghĩa vụ kèm kinh nghiệm thực tế và mẫu issue góp kinh nghiệm; 3 kịch bản đánh giá. **Đã tạo GitHub Release v1.3.0** (gồm cả thay đổi 1.1.0 và 1.2.0); căn cứ lao động dẫn qua công văn, chưa đọc lại bản gốc.
 - **1.2.0** — 30/10/2026 — bổ sung HKD và hóa đơn điện tử, routing và 5 kịch bản đánh giá; hoàn thiện/kiểm thử local 31/10. Bản cập nhật mã nguồn, **chưa tạo tag/GitHub Release 1.2.0**; nguồn đã đọc không đồng nghĩa khóa toàn bộ hiệu lực.
 - **1.1.0** — 28–29/10/2026 — kiểm điều kiện thuế trước mô phỏng, bỏ mặc định tỷ lệ, bổ sung TT99 và nguồn miễn/giảm 2026, regression test và rubric; đã tích hợp main, không đồng nghĩa tạo GitHub Release.
 - **1.0.2** — 18/10/2026 — cập nhật link repo public, giữ nguyên nội dung pháp lý.

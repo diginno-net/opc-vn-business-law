@@ -2,6 +2,13 @@
 
 Tài liệu dành cho người duy trì skill. Trước khi phát hành, chạy qua checklist bên dưới.
 
+## Kiểm chứng 1.3.0 — chạy local 05/12/2026, phát hành GitHub Release v1.3.0
+
+- Thêm `references/10-labor-usage-report.md`, `assets/checklist-bao-cao-su-dung-lao-dong.md`, `assets/checklist-tuan-thu-doanh-nghiep.md` (viết mới, đo độ trùng với checklist cộng đồng tham khảo: chỉ còn tên nghĩa vụ/tên luật), mẫu issue góp kinh nghiệm.
+- `python3 -B -m unittest discover -s tests -q`: pass. `python3 -B scripts/run_evals.py`: **58/58 ca CLI pass**; semantic **23 tình huống / 70 assertion** chưa chạy/chấm mô hình.
+- `--self-test`, `git diff --check`, hai lệnh đóng gói (ZIP 36 file, `.skill` 24 file) và `audit_public.sh`: pass; đã kiểm gói có hai chuyên đề mới, không chứa `.github/`, `launch/`.
+- Căn cứ chuyên đề lao động (NĐ145/NĐ35/NĐ283, CV 1804) dẫn qua công văn Sở Nội vụ Hà Nội, nhãn VALIDITY_UNCONFIRMED; chưa đọc bản gốc.
+
 ## Kiểm chứng 1.2.0 — chạy local 31/10/2026, chưa phát hành
 
 - `quick_validate.py`: metadata skill hợp lệ.

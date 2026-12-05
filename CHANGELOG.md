@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0 — 2026-12-05 (cập nhật mã nguồn, chưa tạo GitHub Release)
+## 1.3.0 — 2026-12-05 (GitHub Release v1.3.0; gộp các thay đổi 1.1.0 và 1.2.0 chưa từng phát hành)
 
 - Thêm chuyên đề **báo cáo tình hình sử dụng lao động (Mẫu 01/PLI)**: căn cứ, kỳ hạn 05/6 và 05/12, kênh nộp Hà Nội (congvieclam.hanoi.gov.vn, hces.vn), quy tắc kê khai (người có HĐLĐ, chủ sở hữu không HĐLĐ, mã BHXH), ký số và kiểm chữ ký, đọc lại sau khi nộp, lưu hồ sơ phòng thanh tra, các bẫy thường gặp.
 - Thêm asset `checklist-bao-cao-su-dung-lao-dong.md` (checklist A–F, mẫu bảng hồ sơ lưu trữ, lịch sử nộp) và 2 kịch bản đánh giá.
