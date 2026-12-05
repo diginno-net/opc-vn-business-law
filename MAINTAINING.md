@@ -2,6 +2,13 @@
 
 Tài liệu dành cho người duy trì skill. Trước khi phát hành, chạy qua checklist bên dưới.
 
+## Kiểm chứng 1.4.0 — chạy local 05/12/2026, phát hành GitHub Release v1.4.0
+
+- Thêm `references/11-year-end-labor-reports.md` (7 báo cáo lao động cuối năm, câu hỏi tự xác định diện phải nộp, kỳ 6 tháng, checklist, kinh nghiệm ẩn danh) và kịch bản đánh giá 24.
+- `python3 -B -m unittest discover -s tests -q`: **42 test pass**. `python3 -B scripts/run_evals.py`: **58/58 ca CLI pass**; semantic **24 tình huống / 74 assertion** chưa chạy/chấm mô hình.
+- `--self-test`, `git diff --check`, hai lệnh đóng gói (ZIP 37 file, `.skill` 25 file, cả hai có chuyên đề 11, không chứa `.github/`, `launch/`) và `audit_public.sh`: pass.
+- TT 58/2026/TT-BYT: đã đọc Điều 17 khoản 2, Điều 19, Điều 20 từ PDF trên cổng văn bản Chính phủ. Các căn cứ khác của chuyên đề 11 (TT 07/2016, NĐ 39/2016, TT 19/2016, Luật Việc làm, NĐ 283/2026) dẫn qua bài tổng hợp, nhãn VALIDITY_UNCONFIRMED.
+
 ## Kiểm chứng 1.3.0 — chạy local 05/12/2026, phát hành GitHub Release v1.3.0
 
 - Thêm `references/10-labor-usage-report.md`, `assets/checklist-bao-cao-su-dung-lao-dong.md`, `assets/checklist-tuan-thu-doanh-nghiep.md` (viết mới, đo độ trùng với checklist cộng đồng tham khảo: chỉ còn tên nghĩa vụ/tên luật), mẫu issue góp kinh nghiệm.

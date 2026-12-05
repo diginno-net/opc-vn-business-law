@@ -1,9 +1,10 @@
 # Changelog
 
-## Chưa phát hành — 2026-12-05
+## 1.4.0 — 2026-12-05 (GitHub Release v1.4.0)
 
 - Thêm `references/11-year-end-labor-reports.md`: 7 báo cáo lao động thường được liệt kê cuối năm (hạn, căn cứ, mức phạt theo bài tổng hợp, nhãn VALIDITY_UNCONFIRMED), câu hỏi tự xác định diện phải nộp, kỳ 6 tháng hay quên, nơi nhận, nguồn số liệu, checklist và 5 kinh nghiệm thực tế ẩn danh.
 - Ghi nhận TT 58/2026/TT-BYT (hiệu lực 15/01/2027) thay TT 19/2016 cho báo cáo y tế lao động: báo cáo năm trước 15/01, Mẫu 01 Phụ lục VII; kỳ năm 2026 vẫn nộp theo TT 19/2016 trước 10/01/2027. Đã đọc các điều về báo cáo, chuyển tiếp, hiệu lực từ PDF chính thức.
+- Thêm kịch bản đánh giá 24 (diện phải nộp 7 báo cáo, chuyển tiếp TT 19 → TT 58).
 - Lịch năm trong checklist tuân thủ: tách hạn 10/01 và 15/01, thêm mốc đầu tháng 7 cho báo cáo TNLĐ 6 tháng.
 
 ## 1.3.0 — 2026-12-05 (GitHub Release v1.3.0; gộp các thay đổi 1.1.0 và 1.2.0 chưa từng phát hành)

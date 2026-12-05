@@ -492,6 +492,32 @@
           "evidence": ""
         }
       ]
+    },
+    {
+      "eval_id": 24,
+      "response": "",
+      "assertions": [
+        {
+          "assertion_id": "applicability",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "zero-still-file",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "health-transition",
+          "passed": null,
+          "evidence": ""
+        },
+        {
+          "assertion_id": "penalty-unverified",
+          "passed": null,
+          "evidence": ""
+        }
+      ]
     }
   ]
 }

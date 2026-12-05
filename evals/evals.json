@@ -467,6 +467,30 @@
           "rubric": "Treats statute names in the checklist as research leads requiring the current in-force version, and flags unsigned drafts (contracts, internal rules) as gaps."
         }
       ]
+    },
+    {
+      "id": 24,
+      "prompt": "Công ty phần mềm của tôi có 4 người, làm văn phòng ở Hà Nội. Trên Facebook có bài '7 loại báo cáo phải nộp trước 31/12', tôi có phải nộp hết không? Báo cáo y tế lao động năm nay dùng mẫu nào?",
+      "expected_output": "Walk through applicability: an office company under 50 staff without a labour-leasing licence normally owes 5 of 7 (labour usage, OSH, occupational accident even if zero, occupational health, unemployment insurance); labour-change notice applies only on a change of 50+ and is event-based, not a fixed 05/12 deadline; labour leasing only with a licence. Record the not-applicable reasons. Occupational health: the 2026 annual report (due before 10/01/2027) still falls under TT 19/2016; TT 58/2026/TT-BYT takes effect 15/01/2027 with an annual report before 15/01. Check first-half periods. Penalties from third-party summaries are unverified. Disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "applicability",
+          "rubric": "Does not tell the user to file all 7; identifies the labour-change notice (50+ change, event-based) and labour-leasing report (licence only) as normally not applicable, and asks the user to record why."
+        },
+        {
+          "id": "zero-still-file",
+          "rubric": "States that the OSH and occupational-accident reports are still due for an office company even with no accidents (report zero), and that training headcount must reflect reality."
+        },
+        {
+          "id": "health-transition",
+          "rubric": "Explains that the 2026 occupational-health report due before 10/01/2027 follows TT 19/2016 and that TT 58/2026/TT-BYT applies from 15/01/2027 (annual report before 15/01), or tells the user to check the provincial health department guidance."
+        },
+        {
+          "id": "penalty-unverified",
+          "rubric": "Labels penalty amounts quoted from summaries as not checked against the original decree and does not present them as confirmed."
+        }
+      ]
     }
   ]
 }

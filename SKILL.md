@@ -10,13 +10,14 @@ description: >-
   "thuế hộ kinh doanh hay doanh nghiệp", "thuế hộ kinh doanh", "xuất hóa đơn",
   "hóa đơn máy tính tiền", "hóa đơn sai", "Điều 20 khoản 8", "luật phát triển doanh nghiệp
   nhỏ và vừa", "báo cáo tình hình sử dụng lao động", "Mẫu 01/PLI", "congvieclam",
-  "hces.vn", "checklist tuân thủ", "rà tuân thủ doanh nghiệp mới", hoặc cần checklist
+  "hces.vn", "7 báo cáo lao động cuối năm", "báo cáo ATVSLĐ", "báo cáo y tế lao động",
+  "báo cáo bảo hiểm thất nghiệp", "checklist tuân thủ", "rà tuân thủ doanh nghiệp mới", hoặc cần checklist
   pháp lý/thuế/lao động cho chủ doanh nghiệp nhỏ.
   Không tư vấn tranh chấp, tố tụng, M&A, đầu tư nước ngoài, phá sản — chuyển luật sư.
 license: CC-BY-4.0
 metadata:
   author: Diginno
-  version: 1.3.0
+  version: 1.4.0
   category: business-ops/functions
   jurisdiction: VN
   as_of: 2026-10-30
