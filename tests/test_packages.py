@@ -43,10 +43,16 @@ class PackageTests(unittest.TestCase):
                 self.assertIn('opc-vn-business-law/scripts/so_sanh_thue.py', names)
                 self.assertIn('opc-vn-business-law/references/09-hkd-tax-invoices.md', names)
                 self.assertIn('opc-vn-business-law/references/11-year-end-labor-reports.md', names)
+                self.assertIn('opc-vn-business-law/references/12-cross-border-ecommerce.md', names)
+                self.assertIn('opc-vn-business-law/references/13-policy-claim-review.md', names)
                 self.assertFalse(any('/evals/' in name or '/tests/' in name for name in names))
                 self.assertNotIn('opc-vn-business-law/scripts/run_evals.py', names)
-            with zipfile.ZipFile(Path(directory) / 'opc-vn-business-law-v1.5.0.zip') as archive:
+            bundles = list(Path(directory).glob('opc-vn-business-law-v*.zip'))
+            self.assertEqual(len(bundles), 1)
+            with zipfile.ZipFile(bundles[0]) as archive:
                 names += archive.namelist()
+                self.assertIn('references/12-cross-border-ecommerce.md', archive.namelist())
+                self.assertIn('references/13-policy-claim-review.md', archive.namelist())
                 self.assertIn('evals/calculator_cases.json', archive.namelist())
                 self.assertIn('tests/test_so_sanh_thue.py', archive.namelist())
                 self.assertIn('scripts/run_evals.py', archive.namelist())

@@ -1,5 +1,12 @@
 # 08 — Nguồn chính thức và quy trình cập nhật
 
+## Hàng nhập khẩu qua sàn — đợt 07/12/2026
+
+- [NĐ 417/2026/NĐ-CP, Công báo](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-417-2026-nd-cp-471980.htm): đối chiếu bản trích chữ PDF Điều 11–13, 15 khoản 2 điểm c, 18 khoản 2 điểm c, 19 khoản 2 điểm b và Điều 30. Không chứng nhận mọi văn bản hướng dẫn, thay thế hoặc triển khai của sàn/kho.
+- [NĐ 18/2021/NĐ-CP, Công báo](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-18-2021-nd-cp-33438.htm): bản trích chữ khoản 11 Điều 1 sửa Điều 29 NĐ 134; mốc 1 triệu ở **khoản 2**. [QĐ 01/2025/QĐ-TTg](https://congbao.chinhphu.vn/detail/tai-ve?id=43803&slug=01-2025-qd-ttg) và [hướng dẫn về GTGT](https://baochinhphu.vn/trien-khai-bai-bo-mien-thue-gtgt-doi-voi-hang-nhap-khau-gia-tri-nho-102250214191738076.htm) để tách cơ chế VAT.
+- **Dự thảo:** [Báo Chính phủ 08/09/2026](https://baochinhphu.vn/hai-quan-de-xuat-giam-nguong-mien-thue-hang-nhap-khau-gia-tri-nho-102260908184520655.htm) giải thích đề xuất 100k; [hồ sơ lấy ý kiến 14/10/2026](https://xaydungchinhsach.chinhphu.vn/du-thao-nghi-dinh-quy-dinh-bien-phap-to-chuc-thi-hanh-luat-thue-xuat-khau-nhap-khau-119261014160305838.htm). [Báo Đầu tư 04/12/2026](https://baodautu.vn/de-xuat-giam-nguong-mien-thue-hang-nhap-khau-qua-san-thuong-mai-dien-tu-xuong-100000-dong-d754141.html) dẫn thông tin Cục Hải quan về hướng áp dụng cả hàng qua sàn; đây là tin về đề xuất, không phải văn bản ban hành.
+- Điểm tra tiếp theo tình huống: [biểu thuế ACFTA (NĐ 118/2022)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2022-nd-cp-38936/43975.htm), [hướng dẫn điều kiện khấu trừ VAT đầu vào](https://chinhsachonline.chinhphu.vn/chinh-sach-thue-gtgt-doi-voi-san-pham-so-che-81018.htm), [CBP Mỹ về đình chỉ de minimis](https://www.cbp.gov/newsroom/national-media-release/cbp-modernizes-low-value-shipment-processing), [Hải quan Trung Quốc về nhập bán lẻ xuyên biên giới](http://www.customs.gov.cn/customs/2026-01/13/article_2026041015241877353.html). Chưa tra thuế suất từng SKU hoặc kết luận hồ sơ một người được khấu trừ/hoàn.
+
 ## Hồ sơ nguồn của đợt rà soát một phần 28/10/2026
 
 **Phạm vi:** thuế/kế toán trong [00](<00-legal-status.md>), [04](<04-accounting.md>), [05](<05-tax.md>), không phải refresh/chứng nhận toàn bộ pháp luật của skill. Đợt sửa dùng lại ghi chép đối chiếu lớp chữ nguồn chính thức ngày 28/10; không tuyên bố đã tự tải/đọc lại tất cả PDF trong đợt sửa này.

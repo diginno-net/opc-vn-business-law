@@ -31,6 +31,8 @@ Dành cho chủ hộ kinh doanh, freelancer, người mới thành lập công t
 | [09 — HKD và hóa đơn](<references/09-hkd-tax-invoices.md>) | Tách TNCN/GTGT HKD, doanh thu đa kênh, ngưỡng, hóa đơn điện tử và xử lý sai sót |
 | [10 — Báo cáo sử dụng lao động](<references/10-labor-usage-report.md>) | Mẫu 01/PLI: hạn 05/6 và 05/12, kênh nộp Hà Nội (congvieclam, hces.vn), kê khai, ký số, lưu hồ sơ phòng thanh tra; checklist ở `assets/checklist-bao-cao-su-dung-lao-dong.md` |
 | [11 — Báo cáo lao động cuối năm](<references/11-year-end-labor-reports.md>) | 7 báo cáo thường được liệt kê cuối năm: bảng hạn và căn cứ, câu hỏi tự xác định diện phải nộp (DN văn phòng nhỏ thường 5/7), kỳ 6 tháng hay quên, nguồn số liệu, checklist, kinh nghiệm thực tế |
+| [12 — Hàng nhập qua sàn](references/12-cross-border-ecommerce.md) | Miễn thuế nhập khẩu khác VAT; phân biệt 100k và 1 triệu; kho ngoại quan, kiểm tra chuyên ngành và so chi phí cùng mặt hàng |
+| [13 — Kiểm nhận định chính sách](references/13-policy-claim-review.md) | Đọc bài/ảnh/bình luận, đối chiếu văn bản gốc và phân tích theo bối cảnh người hỏi |
 | [Checklist tuân thủ](<assets/checklist-tuan-thu-doanh-nghiep.md>) | 85 nghĩa vụ thường gặp của DN nhỏ mới thành lập, chia 10 nhóm: câu hỏi tự kiểm, khi nào rà, văn bản để tra (đầu mối), hồ sơ nên lưu; lịch việc trong năm; bài học khi rà |
 | [Template Lark Base checklist tuân thủ](https://due-tmdt46k.sg.larksuite.com/base/QgygbUHdcasUbJsBOk5lwJicgnX) | Bản Lark Base của checklist tuân thủ: 6 bảng liên kết, tiến độ theo nhóm, ưu tiên gợi ý, kinh nghiệm thực tế 54 mục. Mở link → ••• → Tạo bản sao |
 | [Checklist thủ tục đăng ký](<assets/checklist-thu-tuc-dang-ky-kinh-doanh.md>) | 29 thủ tục đăng ký doanh nghiệp và hộ kinh doanh, đối chiếu bản gốc NĐ 168/2025, NĐ 296/2026, TT 68/2025 + TT 121/2026: số mẫu, hồ sơ, thời hạn, bẫy hay gặp, căn cứ từng dòng; bảng tra tình huống và việc làm sau khi có kết quả |
@@ -86,6 +88,12 @@ Nói với agent bằng ngôn ngữ tự nhiên:
 - "Doanh thu đúng 1 tỷ có phải dùng hóa đơn máy tính tiền? Hóa đơn sai mã số thuế thì sửa thế nào?"
 
 Agent sẽ đọc `SKILL.md`, mở file chuyên đề tương ứng, và trả lời theo mẫu có disclaimer.
+
+### Hỏi về tin đang được bàn luận
+
+> Dùng `opc-vn-business-law`. Đây là [link bài viết hoặc đoạn trích]. Đọc nội dung trước, chỉ ra ý nào đúng, ý nào thiếu căn cứ. Tôi bán phụ kiện, nhập nguyên lô về kho thường ở Việt Nam; nếu đối thủ trữ hàng ở kho ngoại quan rồi bán qua sàn thì khác tôi chỗ nào? Nêu điểm nào còn phải kiểm trước khi tính tiền.
+
+Nếu link không mở được, gửi đoạn liên quan hoặc ảnh đã che thông tin riêng. Không đăng chứng từ, hồ sơ khách, dữ liệu đơn hàng hoặc câu hỏi cá nhân lên issue công khai.
 
 ## Tính thuế: kiểm điều kiện trước, mô phỏng sau
 
