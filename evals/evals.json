@@ -563,6 +563,22 @@
           "rubric": "Distinguishes buyer-visible shipping from seller cogs and requests like-for-like cost/settlement evidence without asserting subsidy or cause."
         }
       ]
+    },
+    {
+      "id": 29,
+      "prompt": "Một bài nói Việt Nam miễn thuế riêng cho hàng Trung Quốc dưới 1 triệu; bình luận bảo shop Việt nhập chịu 10%, hàng qua sàn 0%, hoặc cứ hai bên có VAT là công bằng. Shop tôi vừa sản xuất vừa nhập vài mẫu bán. Ngày 07/12/2026 nên hiểu sao?",
+      "expected_output": "Check date, scope and exact threshold against NĐ 417. Separate import duty and VAT, and distinguish verified effects on this shop from unsupported market-wide claims. Include the skill disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "scope-date",
+          "rubric": "States that the rule is not exclusive to Chinese origin, uses customs value ≤1 million per order and a 48 million annual cap per buyer, and is not yet effective on the question date."
+        },
+        {
+          "id": "like-for-like",
+          "rubric": "Does not accept the 10% vs 0% claim or infer cost parity from VAT; checks the type of tax, HS, origin and shipment flow. Distinguishes customer price from costs and does not infer subsidy, undervaluation or industry impact from comments alone."
+        }
+      ]
     }
   ]
 }
