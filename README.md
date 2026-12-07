@@ -8,18 +8,7 @@ Dành cho chủ hộ kinh doanh, freelancer, chủ công ty nhỏ và người h
 
 ## Cách hoạt động
 
-```mermaid
-flowchart TD
-    U["Bạn hỏi<br/>Mục tiêu, tình huống, link hoặc ảnh"]
-    F["Tệp trên hệ thống của bạn<br/>Hồ sơ và số liệu liên quan mà bạn cho phép đọc"]
-    S["Skill OPC VN Business Law<br/>Quy trình tra cứu và nguồn chính thức"]
-    A["Agent đối chiếu<br/>Dữ kiện của bạn với quy định đúng kỳ"]
-    O["Câu trả lời theo trường hợp của bạn<br/>Kết luận có điều kiện, căn cứ và việc cần kiểm tiếp"]
-    U --> A
-    F --> A
-    S --> A
-    A --> O
-```
+[![Sơ đồ: agent đối chiếu câu hỏi và hồ sơ được phép đọc với quy định đúng kỳ; nếu thiếu dữ kiện, agent hỏi thêm hoặc nêu giả định.](docs/diagrams/opc-context.svg)](docs/diagrams/opc-context.svg)
 
 **Bạn cho biết mình muốn quyết định gì; tệp của bạn cho biết doanh nghiệp đang vận hành ra sao; skill giúp agent biết cần kiểm quy định nào.** Tệp có thể là bản tóm tắt doanh nghiệp, bảng doanh thu theo kênh, quy trình xuất hóa đơn hoặc bảng chi phí nhập hàng. Không cần dán lại hết vào chat: đính kèm bản đã che thông tin riêng hoặc chỉ đúng đường dẫn trong workspace mà agent có quyền đọc.
 

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="875" viewBox="0 0 1680 875">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 4 L0 8 z"/></marker></defs>
+<rect x="0" y="0" width="1680" height="875" fill="#FFFFFF"/>
+<text x="40" y="58" font-size="34" fill="#0055A4" font-weight="700">OPC VN Business Law hoạt động thế nào?</text>
+<text x="40" y="92" font-size="21" fill="#0055A4">Agent đối chiếu câu hỏi và hồ sơ được phép đọc với quy định đúng kỳ.</text>
+<rect x="40" y="114" width="1600" height="54" rx="8" fill="#FFFFFF" stroke="#C9D8EC" stroke-width="1.5"/>
+<text x="60" y="147" font-size="18" fill="#0055A4" font-weight="700">Cách đọc</text>
+<rect x="200" y="129" width="22" height="22" rx="4" fill="#E3F4D0" stroke="#3F7D1E" stroke-width="2"/>
+<text x="233" y="147" font-size="18" fill="#0055A4">Bạn thực hiện</text>
+<rect x="408" y="129" width="22" height="22" rx="4" fill="#DCEBFF" stroke="#0055A4" stroke-width="2"/>
+<text x="441" y="147" font-size="18" fill="#0055A4">Agent thực hiện</text>
+<rect x="626" y="129" width="22" height="22" rx="4" fill="#FFF6D6" stroke="#B7791F" stroke-width="2"/>
+<text x="659" y="147" font-size="18" fill="#0055A4">Điểm rẽ nhánh</text>
+<polyline points="855,141 909,141" fill="none" stroke="#0055A4" stroke-width="2.5"/>
+<text x="924" y="147" font-size="18" fill="#0055A4">Luồng xử lý</text>
+<polyline points="1090,141 1144,141" fill="none" stroke="#C9D8EC" stroke-width="3"/>
+<text x="1159" y="147" font-size="18" fill="#0055A4">Nguồn để đối chiếu</text>
+<rect x="40" y="194" width="1600" height="138" rx="0" fill="#EEF4FB" stroke="#C9D8EC" stroke-width="1"/>
+<rect x="40" y="194" width="200" height="138" rx="0" fill="#0055A4" stroke="#FFFFFF" stroke-width="2"/>
+<text x="58" y="261" font-size="20" fill="#FFFFFF" font-weight="700">Bạn</text>
+<text x="58" y="287" font-size="15" fill="#FFFFFF">Người đặt câu hỏi</text>
+<rect x="40" y="332" width="1600" height="312" rx="0" fill="#FFFFFF" stroke="#C9D8EC" stroke-width="1"/>
+<rect x="40" y="332" width="200" height="312" rx="0" fill="#0055A4" stroke="#FFFFFF" stroke-width="2"/>
+<text x="58" y="486" font-size="20" fill="#FFFFFF" font-weight="700">Agent</text>
+<text x="58" y="512" font-size="15" fill="#FFFFFF">Đọc và đối chiếu</text>
+<rect x="40" y="644" width="1600" height="144" rx="0" fill="#EEF4FB" stroke="#C9D8EC" stroke-width="1"/>
+<rect x="40" y="644" width="200" height="144" rx="0" fill="#0055A4" stroke="#FFFFFF" stroke-width="2"/>
+<text x="58" y="714" font-size="20" fill="#FFFFFF" font-weight="700">Nguồn</text>
+<text x="58" y="740" font-size="15" fill="#FFFFFF">Không tự quét hệ thống</text>
+<circle cx="270" cy="263" r="22" fill="#FFFFFF" stroke="#0055A4" stroke-width="2.5"/>
+<rect x="330" y="211" width="250" height="104" rx="14" fill="#E3F4D0" stroke="#3F7D1E" stroke-width="2.5"/>
+<text x="344" y="235" font-size="13" fill="#3F7D1E" font-weight="700">👤 Thủ công trên phần mềm</text>
+<text x="344" y="263" font-size="16" fill="#24501A" font-weight="700">1 · Nêu câu hỏi</text>
+<text x="344" y="284" font-size="15" fill="#24501A">Chỉ tệp liên quan hoặc</text>
+<text x="344" y="305" font-size="15" fill="#24501A">gửi đoạn đã che dữ liệu</text>
+<rect x="330" y="368" width="250" height="104" rx="14" fill="#DCEBFF" stroke="#0055A4" stroke-width="2.5"/>
+<text x="344" y="392" font-size="13" fill="#0055A4" font-weight="700">⚙ Tự động</text>
+<text x="344" y="420" font-size="16" fill="#0B3D7A" font-weight="700">2 · Đọc có chọn lọc</text>
+<text x="344" y="441" font-size="15" fill="#0B3D7A">Không đoán từ tên tệp</text>
+<text x="344" y="462" font-size="15" fill="#0B3D7A">hay tiêu đề bài viết</text>
+<rect x="658" y="388" width="64" height="64" rx="0" fill="#FFF6D6" stroke="#B7791F" stroke-width="2.5" transform="rotate(45 690 420)"/>
+<text x="690" y="429" font-size="26" fill="#B7791F" font-weight="700" text-anchor="middle">X</text>
+<text x="690" y="363" font-size="15" fill="#6B4300" font-weight="700" text-anchor="middle">Đủ dữ kiện?</text>
+<rect x="770" y="513" width="250" height="104" rx="14" fill="#DCEBFF" stroke="#0055A4" stroke-width="2.5"/>
+<text x="784" y="537" font-size="13" fill="#0055A4" font-weight="700">⚙ Tự động</text>
+<text x="784" y="565" font-size="16" fill="#0B3D7A" font-weight="700">3 · Nêu dữ kiện thiếu</text>
+<text x="784" y="586" font-size="15" fill="#0B3D7A">Xin đoạn cần kiểm; nếu chưa</text>
+<text x="784" y="607" font-size="15" fill="#0B3D7A">có thì ghi rõ giả định</text>
+<rect x="1010" y="368" width="250" height="104" rx="14" fill="#DCEBFF" stroke="#0055A4" stroke-width="2.5"/>
+<text x="1024" y="392" font-size="13" fill="#0055A4" font-weight="700">▦ Tự động – kiểm quy tắc</text>
+<text x="1024" y="420" font-size="16" fill="#0B3D7A" font-weight="700">4 · Đối chiếu đúng kỳ</text>
+<text x="1024" y="441" font-size="15" fill="#0B3D7A">Tách hiệu lực, chưa áp dụng</text>
+<text x="1024" y="462" font-size="15" fill="#0B3D7A">và dự thảo</text>
+<rect x="1295" y="368" width="250" height="104" rx="14" fill="#DCEBFF" stroke="#0055A4" stroke-width="2.5"/>
+<text x="1309" y="392" font-size="13" fill="#0055A4" font-weight="700">⚙ Tự động</text>
+<text x="1309" y="420" font-size="16" fill="#0B3D7A" font-weight="700">5 · Trả lời theo hồ sơ</text>
+<text x="1309" y="441" font-size="15" fill="#0B3D7A">Nêu căn cứ, điều kiện</text>
+<text x="1309" y="462" font-size="15" fill="#0B3D7A">và việc cần kiểm tiếp</text>
+<circle cx="1595" cy="420" r="22" fill="#FFFFFF" stroke="#0055A4" stroke-width="6"/>
+<rect x="348" y="681" width="214" height="70" rx="8" fill="#FFFFFF" stroke="#0055A4" stroke-width="2"/>
+<text x="455" y="709" font-size="17" fill="#0055A4" font-weight="700" text-anchor="middle">Tệp của bạn</text>
+<text x="455" y="734" font-size="15" fill="#0055A4" text-anchor="middle">Chỉ khi được phép đọc</text>
+<rect x="1103" y="681" width="214" height="70" rx="8" fill="#FFFFFF" stroke="#0055A4" stroke-width="2"/>
+<text x="1210" y="709" font-size="17" fill="#0055A4" font-weight="700" text-anchor="middle">Skill OPC + văn bản</text>
+<text x="1210" y="734" font-size="15" fill="#0055A4" text-anchor="middle">Quy trình và nguồn tra</text>
+<polyline points="292,263 330,263" fill="none" stroke="#0055A4" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="455,315 455,368" fill="none" stroke="#0055A4" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="580,420 645,420" fill="none" stroke="#0055A4" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="735,420 1010,420" fill="none" stroke="#0055A4" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="764" y="408" font-size="14" fill="#0055A4" font-weight="700">Đủ</text>
+<polyline points="690,465 690,565 770,565" fill="none" stroke="#0055A4" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="707" y="530" font-size="14" fill="#0055A4" font-weight="700">Thiếu</text>
+<polyline points="1020,565 1052,565 1052,494 1135,494 1135,472" fill="none" stroke="#0055A4" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="1260,420 1295,420" fill="none" stroke="#0055A4" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="1545,420 1573,420" fill="none" stroke="#0055A4" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="455,681 455,472" fill="none" stroke="#C9D8EC" stroke-width="3"/>
+<polyline points="1210,681 1210,472" fill="none" stroke="#C9D8EC" stroke-width="3"/>
+<text x="40" y="824" font-size="18" fill="#0055A4">Chỉ dùng hồ sơ liên quan. Không đưa tài liệu riêng lên GitHub. Kết quả để tham khảo, không thay tư vấn chuyên môn.</text>
+</svg>
