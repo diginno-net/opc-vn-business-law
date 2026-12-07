@@ -2,6 +2,17 @@
 
 > **as_of: 30/10/2026 — rà soát một phần:** thuế/kế toán DN mốc 28/10; HKD/hóa đơn đối chiếu 29–30/10, hoàn thiện tài liệu/kiểm thử 31/10. Mốc này không chứng nhận toàn bộ skill còn hiệu lực. Nội dung quản trị, chuyển đổi và dự thảo giữ tri thức lịch sử **17/10/2026**, chưa kiểm lại toàn diện. Trước tư vấn/kê khai phải kiểm văn bản gốc và quan hệ sửa đổi của kỳ liên quan, không chờ đủ sáu tháng.
 
+## Hàng nhập khẩu qua sàn — đợt 07/12/2026
+
+Chuyên đề [12](12-cross-border-ecommerce.md), nguồn tại [08](08-sources.md). Mốc riêng, không nâng ngày kiểm của các chuyên đề khác.
+
+| Văn bản/hồ sơ | Trạng thái và giới hạn |
+|---|---|
+| [NĐ 417/2026/NĐ-CP](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-417-2026-nd-cp-471980.htm) | VERIFIED_SOURCE_TEXT. Ký 20/11/2026, Công báo 02/12, hiệu lực **01/03/2027** theo Điều 30. Điều 11–13, 15, 18–19: thuế nhập khẩu, kiểm tra chuyên ngành, trị giá, dữ liệu kho ngoại quan. Tại mốc kiểm: **đã ban hành, chưa hiệu lực**. Kiểm sửa đổi, hướng dẫn và thời điểm giao dịch trước khi áp dụng. |
+| NĐ 134/2016/NĐ-CP, được sửa bởi [NĐ 18/2021](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-18-2021-nd-cp-33438.htm) | VERIFIED_SOURCE_TEXT cho khoản 2 Điều 29 được sửa tại khoản 11 Điều 1 NĐ 18: mốc trị giá 1 triệu cho hàng bưu chính/chuyển phát nhanh. VALIDITY_UNCONFIRMED cho toàn bộ chuỗi sửa đổi và từng nhánh xử lý; đọc cùng Điều 12 khoản 3 NĐ 417 từ kỳ áp dụng của NĐ 417. |
+| [QĐ 01/2025/QĐ-TTg](https://congbao.chinhphu.vn/detail/tai-ve?id=43803&slug=01-2025-qd-ttg) | Điều 1–2: bãi bỏ QĐ 78/2010 từ 18/02/2025. Đây không phải căn cứ để suy mọi miễn thuế nhập khẩu theo nghị định đã bị bãi bỏ. |
+| [Hồ sơ dự thảo thay NĐ 134](https://xaydungchinhsach.chinhphu.vn/du-thao-nghi-dinh-quy-dinh-bien-phap-to-chuc-thi-hanh-luat-thue-xuat-khau-nhap-khau-119261014160305838.htm) | **DỰ THẢO** tại mốc đối chiếu; đề xuất ngưỡng 100.000 đồng trị giá hải quan/lần nhập do Cục Hải quan giải thích tháng 9/2026; chưa xác minh bản ký áp dụng mức này. Không phải bản dự thảo của NĐ 417. |
+
 ## Thuế/kế toán: điều khoản đã đối chiếu trong bằng chứng ngày 28/10
 
 **VERIFIED_SOURCE_TEXT** = có nội dung nguồn chính thức cho điều khoản nêu; **VALIDITY_UNCONFIRMED** = chưa khóa toàn bộ sửa đổi/hiệu lực tới ngày rà soát; **REPLACED** = có điều khoản thay thế được chỉ ra. Hai nhãn đầu có thể cùng đúng. Xem [nguồn và giới hạn](<08-sources.md>); lượt cập nhật tài liệu này sử dụng lại bằng chứng nghiên cứu, không phải chứng thực hiệu lực độc lập.

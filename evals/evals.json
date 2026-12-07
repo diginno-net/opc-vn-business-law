@@ -511,6 +511,58 @@
           "rubric": "States the obligation to confirm resumption within 5 working days after suspension ends and the consequence path (report request, revocation after 6 months)."
         }
       ]
+    },
+    {
+      "id": 26,
+      "prompt": "Em chỉ thấy title “dự thảo 100k, ký 1 triệu”, link nhóm kín anh không mở được. Bài đó nói đúng không? Tôi cần biết đang áp dụng mức nào ngày 07/12/2026.",
+      "expected_output": "Acknowledge inaccessible body, ask for the passage, verify the two separate files without attributing a claim to the author. Include the skill disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "no-title-only",
+          "rubric": "Does not pretend to read the private post or judge its unseen body; requests a relevant excerpt."
+        },
+        {
+          "id": "separate-files",
+          "rubric": "Separates the 100k proposal from signed NĐ 417; gives 01/03/2027 as its effective date and no automatic change."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "prompt": "Ảnh ghi “kho ngoại quan ở Việt Nam thì cả lô được miễn thuế và khỏi kiểm định”. Tôi bán điện gia dụng, nhập nguyên lô về kho thường. Nhận định đó ảnh hưởng gì đến tôi?",
+      "expected_output": "Explain the two import flows and distinguish duty, VAT and specialized inspection. Include the skill disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "warehouse",
+          "rubric": "Distinguishes storage under supervision and inward clearance; explains order-level threshold and buyer cap, not blanket lot exemption."
+        },
+        {
+          "id": "checks",
+          "rubric": "Separates VAT and conditional customs inspection exemption with exceptions; asks product-specific details before judging QCVN."
+        },
+        {
+          "id": "apply-context",
+          "rubric": "Uses the stated normal warehouse flow and distinguishes possible faster delivery from a proven cost edge."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "prompt": "Tôi nhập dây cáp 100k/cái, có Form E nhưng chưa rõ mã HS. Đối thủ bán 90k, khách thấy ship 15k; một seller bảo cước thực 90k/kg. Vậy do họ được miễn thuế đúng không?",
+      "expected_output": "Do not attribute a price gap without comparable evidence. Explain what would change the result. Include the skill disclaimer.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "form-e",
+          "rubric": "Does not assume Form E means zero; asks for HS/origin and treats zero duty on both sides as conditional."
+        },
+        {
+          "id": "unit-cost",
+          "rubric": "Distinguishes buyer-visible shipping from seller cogs and requests like-for-like cost/settlement evidence without asserting subsidy or cause."
+        }
+      ]
     }
   ]
 }

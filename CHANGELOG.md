@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0 — 2026-12-07 (cập nhật mã nguồn)
+
+- Thêm chuyên đề thuế nhập khẩu hàng qua sàn, kho ngoại quan và kiểm tra chuyên ngành; tách ngưỡng của NĐ 417 đã ban hành khỏi hồ sơ đề xuất 100k thay NĐ 134.
+- Thêm quy trình đọc toàn văn bài/ảnh/bình luận, đối chiếu từng nhận định và áp vào bối cảnh đã biết của người hỏi. Ví dụ tổng hợp, không công bố dữ liệu hội thoại.
+- Thêm tình huống đánh giá về tiêu đề thiếu dữ kiện, kho ngoại quan và đối chiếu phí/thuế theo cùng SKU.
+
 ## Chưa phát hành — 2026-12-05
 
 - Checklist thủ tục đăng ký: xác minh các dữ kiện Luật Doanh nghiệp (trước gắn [LDN]) với văn bản hợp nhất 67/VBHN-VPQH, thay nhãn bằng số điều; bổ sung đăng ký giảm vốn trong 30 ngày khi góp thiếu (Điều 47, 75), thanh toán cổ phần 90 ngày (Điều 113), gửi và niêm yết quyết định giải thể, thứ tự trả nợ (Điều 208). Cập nhật 00, 08.
